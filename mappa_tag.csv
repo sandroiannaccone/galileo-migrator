@@ -1,0 +1,2461 @@
+﻿old_tag,count,new_tag
+salute,2627,DROP
+medicina e biotech,2485,DROP
+ambiente,1761,DROP
+spazio,1600,DROP
+recensioni,1074,libri
+libri,940,libri
+etica e politica,914,DROP
+comportamento,911,comportamento
+evoluzione,883,evoluzione
+astronomia,794,astronomia
+animali,766,DROP
+neuroscienze,660,neuroscienze
+cervello,628,neuroscienze
+medicina,623,DROP
+piante e animali,604,DROP
+fisica e materiali,539,DROP
+fisica,536,fisica
+genetica,533,genetica
+hi tech,501,DROP
+COVID-19,471,covid-19
+coronavirus,459,covid-19
+ricerca italiana,448,DROP
+media,446,media
+diritti umani,426,diritti umani
+culture,411,DROP
+alimentazione,406,alimentazione
+missioni spaziali,402,missioni spaziali
+tecnologia,398,DROP
+biologia,386,biologia
+inquinamento,360,inquinamento
+chimica,350,chimica
+matematica,324,matematica
+virus,307,virus
+nasa,304,nasa
+tumori,302,oncologia
+vaccini,298,vaccini
+energia,294,energia
+universo,268,universo
+psicologia,264,psicologia
+ricerca,263,DROP
+cambiamenti climatici,253,crisi climatica
+internet,253,internet
+sistema solare,241,sistema solare
+farmaci,240,farmaci
+innovazione e sviluppo,240,DROP
+archeologia,232,archeologia
+marte,225,marte
+società,225,DROP
+batteri,217,batteri
+clima,216,crisi climatica
+hiv / aids,213,hiv e aids
+antropologia,187,antropologia
+etologia,186,etologia
+luna,186,luna
+cellule staminali,184,cellule staminali
+dna,184,dna
+geologia,180,geologia
+astrofisica,178,astrofisica
+paleontologia,177,paleontologia
+infezioni,172,malattie infettive
+studi di genere,168,studi di genere
+italia,166,DROP
+malattie infettive,166,malattie infettive
+bambini,159,pediatria
+sanità,158,sanità
+ecologia,152,ecologia
+stelle,152,stelle
+sole,147,sole
+alzheimer,144,alzheimer
+cancro,142,oncologia
+fisica delle particelle,141,fisica delle particelle
+informatica,138,informatica
+riscaldamento globale,137,crisi climatica
+terra,137,terra
+agricoltura,135,agricoltura
+pianeti,134,pianeti
+malattie neurodegenerative,133,malattie neurodegenerative
+stazione spaziale internazionale,132,stazione spaziale internazionale
+insetti,129,insetti
+mostre,129,mostre ed eventi
+sport,128,sport
+biotecnologie,125,biotecnologie
+dinosauri,125,dinosauri
+neurologia,124,neuroscienze
+acqua,121,acqua
+esa,120,esa
+scuola,119,scuola
+prevenzione,116,prevenzione
+africa,115,DROP
+donne,114,DROP
+robotica,114,robotica
+asteroidi,111,asteroidi
+intelligenza artificiale,109,intelligenza artificiale
+malattie cardiovascolari,108,malattie cardiovascolari
+fisica quantistica,106,fisica quantistica
+nanotecnologie,105,nanotecnologie
+buchi neri,104,buchi neri
+terremoti,104,terremoti
+nuove tecnologie,102,DROP
+mare,101,oceani
+economia,100,economia
+obesità,100,obesità
+piante,100,piante
+uccelli,100,uccelli
+astronauti,99,astronauti
+sclerosi multipla,99,sclerosi multipla
+politica della ricerca,98,politica della ricerca
+sistema immunitario,98,sistema immunitario
+storia,98,storia della scienza
+memoria,97,memoria
+telescopi,95,telescopi
+immagini,94,DROP
+paleoantropologia,92,paleoantropologia
+procreazione assistita,92,procreazione assistita
+biodiversità,90,biodiversità
+diabete,86,diabete
+ebola,86,ebola
+salute+,86,DROP
+esopianeti,85,esopianeti
+sessualità,84,sessualità
+influenza,83,influenza
+cultura,82,DROP
+disastri ambientali,82,disastri ambientali
+satelliti,81,satelliti
+comete,80,comete
+fisiologia,80,DROP
+galassie,80,galassie
+musica,80,musica
+autismo,79,autismo
+divulgazione,79,comunicazione della scienza
+specie in estinzione,78,specie a rischio
+dieta,77,alimentazione
+oncologia,77,oncologia
+europa,76,DROP
+oms,76,sanità
+parkinson,76,parkinson
+botanica,75,botanica
+premi nobel,74,premi nobel
+sonno,72,sonno
+cetacei,71,cetacei
+linguaggio,71,linguaggio
+meteorologia,71,meteorologia
+arte,69,arte
+social network,68,social network
+ogm,67,ogm
+politica,67,DROP
+depressione,66,depressione
+microbiologia,66,microbiologia
+storia della scienza,66,storia della scienza
+donne e scienza,65,donne e scienza
+vulcani,65,vulcani
+zoologia,65,zoologia
+eventi,64,mostre ed eventi
+neuroni,64,neuroscienze
+premi,64,DROP
+primati,64,primati
+tumore al seno,63,oncologia
+fossili,62,fossili
+oceani,62,oceani
+cani,61,animali domestici
+cibo,61,alimentazione
+cina,61,DROP
+droghe,61,dipendenze
+materia oscura,61,materia oscura
+pesci,60,pesci
+rifiuti,60,rifiuti
+smartphone,60,smartphone
+gravidanza,59,gravidanza
+cuore,58,malattie cardiovascolari
+invecchiamento,58,invecchiamento
+fotografia,57,arte
+mediterraneo,57,mediterraneo
+sangue,57,DROP
+armamenti,56,armamenti
+lhc,56,cern
+malaria,56,malaria
+trapianti,56,trapianti
+elettronica,55,elettronica
+plastica,55,plastica
+bioetica,54,bioetica
+comunicazione della scienza,54,comunicazione della scienza
+ottica,54,ottica
+computer,53,informatica
+inquinamento atmosferico,53,inquinamento
+materiali,53,materiali
+epidemiologia,52,epidemiologia
+nuovi materiali,52,materiali
+stress,52,psicologia
+video,52,DROP
+cosmologia,51,cosmologia
+editoria scientifica,51,editoria scientifica
+riproduzione,51,sessualità
+terapia genica,51,terapia genica
+antibiotici,50,antibiotici
+biologia marina,50,oceani
+dermatologia,50,dermatologia
+luce,50,ottica
+resistenza agli antibiotici,50,antibiotici
+rettili,50,rettili
+salute femminile,49,salute femminile
+telescopio spaziale hubble,49,telescopi
+cern,48,cern
+neanderthal,48,paleoantropologia
+sicurezza,48,DROP
+vita,48,DROP
+antartide,47,antartide
+finanziamenti alla ricerca,47,politica della ricerca
+homo sapiens,47,paleoantropologia
+neurofisiologia,47,neuroscienze
+cinema,46,cinema
+comunicazione,46,comunicazione della scienza
+contraccezione,46,salute femminile
+legge 40,46,procreazione assistita
+caccia,44,DROP
+diagnostica,44,diagnostica
+dipendenze,44,dipendenze
+sperimentazione animale,44,bioetica
+bosone di higgs,43,fisica delle particelle
+computer quantistici,43,computer quantistici
+biologia molecolare,42,biologia
+educazione,42,scuola
+fumo,42,fumo
+microbioma,42,microbioma
+petrolio,42,energia
+relatività,42,relatività
+robot,42,robotica
+salute riproduttiva,42,salute femminile
+via lattea,42,galassie
+vita extraterrestre,42,vita extraterrestre
+cannabis,41,dipendenze
+centrali nucleari,41,energia nucleare
+microrganismi,41,microbiologia
+proteine,41,biochimica
+sismologia,41,terremoti
+eclissi,40,astronomia
+google,40,internet
+malattie genetiche,40,genetica
+ricerca sul cancro,40,oncologia
+saturno,40,pianeti
+sesso,40,sessualità
+storia della fisica,40,storia della scienza
+università,40,università
+vaccino,40,vaccini
+zanzare,40,insetti
+allergie,39,sistema immunitario
+conflitti,39,geopolitica
+crispr,39,crispr
+emozioni,39,psicologia
+metabolismo,39,biochimica
+onde gravitazionali,39,onde gravitazionali
+paesi in via di sviluppo,39,geopolitica
+pandemia,39,covid-19
+scoperte,39,DROP
+unione europea,39,geopolitica
+adolescenti,38,pediatria
+immunologia,38,sistema immunitario
+lavoro,38,lavoro
+neutrini,38,fisica delle particelle
+recensione,38,libri
+sviluppo sostenibile,38,ecologia
+didattica,37,scuola
+energia solare,37,energie rinnovabili
+gas serra,37,crisi climatica
+incidenti nucleari,37,energia nucleare
+malattie rare,37,malattie rare
+meteoriti,37,asteroidi
+fertilità,36,procreazione assistita
+microplastiche,36,plastica
+particelle,36,fisica delle particelle
+science,36,DROP
+scienza,36,DROP
+telecomunicazioni,36,internet
+terapie,36,farmaci
+visione,36,neuroscienze
+diritti civili,35,diritti umani
+disturbi del sonno,35,sonno
+influenza aviaria,35,influenza
+innovazione,35,DROP
+intestino,35,DROP
+laser,35,ottica
+libro,35,libri
+olfatto,35,neuroscienze
+ominidi,35,paleoantropologia
+psichiatria,35,salute mentale
+balene,34,cetacei
+giove,34,pianeti
+medicina rigenerativa,34,cellule staminali
+nuovi farmaci,34,farmaci
+salute sessuale,34,sessualità
+2019-nCoV,33,covid-19
+conservazione,33,biodiversità
+genoma,33,genetica
+geopolitica,33,geopolitica
+grafene,33,materiali
+neurobiologia,33,neuroscienze
+radiazioni,33,radiazioni
+temperature,33,crisi climatica
+varianti,33,covid-19
+vista,33,neuroscienze
+wwf,33,ecologia
+api,32,insetti
+elezioni,32,DROP
+geni,32,genetica
+giappone,32,DROP
+infertilità,32,procreazione assistita
+mammiferi,32,mammiferi
+nucleare,32,energia nucleare
+pesticidi,32,inquinamento
+tabacco,32,fumo
+apprendimento,31,psicologia
+atmosfera,31,meteorologia
+fotovoltaico,31,energie rinnovabili
+meteore,31,asteroidi
+nobel,31,premi nobel
+nuove specie,31,biodiversità
+ormoni,31,biochimica
+pediatria,31,pediatria
+preistoria,31,paleoantropologia
+sensori,31,elettronica
+arte e scienza,30,arte
+big bang,30,cosmologia
+biochimica,30,biochimica
+caffè,30,alimentazione
+energie rinnovabili,30,energie rinnovabili
+guerra,30,geopolitica
+igiene,30,prevenzione
+medicina digitale,30,DROP
+pesca,30,oceani
+sicurezza alimentare,30,alimentazione
+sondaggi,30,DROP
+diabete tipo 2,29,diabete
+ecosistemi,29,ecologia
+fisica della materia,29,fisica
+istruzione,29,scuola
+simulazioni,29,informatica
+aifa,28,sanità
+cardiologia,28,malattie cardiovascolari
+diagnosi precoce,28,diagnostica
+esplorazioni,28,esplorazioni
+scienza e società,28,DROP
+sostenibilità,28,ecologia
+stampa 3D,28,stampa 3d
+viaggi aerei,28,trasporti
+web,28,internet
+alcol,27,dipendenze
+brevetti,27,economia
+città,27,DROP
+curiosity,27,marte
+energia elettrica,27,energia
+felini,27,mammiferi
+imaging,27,diagnostica
+pelle,27,dermatologia
+videogiochi,27,videogiochi
+cannabis terapeutica,26,farmaci
+denti,26,DROP
+epilessia,26,epilessia
+esercizio fisico,26,sport
+filosofia della scienza,26,filosofia della scienza
+fotoni,26,ottica
+fukushima,26,energia nucleare
+leucemie,26,oncologia
+longevità,26,invecchiamento
+meccanica quantistica,26,fisica quantistica
+nature,26,DROP
+origini della vita,26,evoluzione
+privacy,26,privacy
+salute mentale,26,salute mentale
+sigarette elettroniche,26,fumo
+udito,26,neuroscienze
+automobili,25,trasporti
+calcio,25,sport
+chirurgia,25,chirurgia
+cometa,25,comete
+dolore,25,dolore
+farmacologia,25,farmaci
+ictus,25,malattie cardiovascolari
+leggi,25,DROP
+occhi,25,DROP
+politica sanitaria,25,sanità
+scioglimento dei ghiacciai,25,crisi climatica
+sociologia,25,antropologia
+storia della medicina,25,storia della scienza
+aerospazio,24,aerospazio
+biologia cellulare,24,biologia
+clonazione,24,biotecnologie
+ecosistema marino,24,oceani
+filosofia,24,filosofia della scienza
+foreste,24,foreste
+immigrazione,24,geopolitica
+leonardo da vinci,24,DROP
+olimpiadi,24,sport
+pena di morte,24,diritti umani
+ricerca di base,24,politica della ricerca
+software,24,informatica
+acustica,23,fisica
+anatomia,23,DROP
+cellule,23,biologia
+concorsi,23,mostre ed eventi
+demografia,23,DROP
+geofisica,23,geologia
+malattie infiammatorie,23,malattie autoimmuni
+personaggi,23,DROP
+riciclo,23,rifiuti
+sensi,23,neuroscienze
+vulcanologia,23,vulcani
+zika,23,malattie infettive
+aeronautica,22,aerospazio
+asteroide,22,asteroidi
+epigenetica,22,genetica
+iniziative,22,mostre ed eventi
+intestino e cervello,22,neuroscienze
+ipertensione,22,malattie cardiovascolari
+mobilità sostenibile,22,mobilità sostenibile
+musei,22,mostre ed eventi
+natura,22,DROP
+pianeti extrasolari,22,esopianeti
+realtà virtuale,22,realtà virtuale
+sistema nervoso,22,neuroscienze
+aborto,21,bioetica
+armi chimiche,21,armamenti
+assistenza sanitaria,21,sanità
+classifiche,21,DROP
+comportamento animale,21,etologia
+disabilità,21,DROP
+effetto serra,21,crisi climatica
+einstein,21,DROP
+facebook,21,social network
+gatti,21,animali domestici
+linguistica,21,linguaggio
+roma,21,DROP
+rosetta,21,comete
+Space X,20,spacex
+agenzia spaziale italiana,20,missioni spaziali
+ansia,20,salute mentale
+anziani,20,invecchiamento
+bioingegneria,20,biotecnologie
+entomologia,20,insetti
+eventi catastrofici,20,disastri ambientali
+fusione nucleare,20,fusione nucleare
+grandi scimmie,20,primati
+gravità,20,relatività
+immunoterapia,20,immunoterapia
+industria,20,economia
+microscopi,20,ottica
+missioni lunari,20,luna
+molecole,20,chimica
+muscoli,20,DROP
+neonati,20,pediatria
+onu,20,geopolitica
+raggi cosmici,20,fisica delle particelle
+religione e scienza,20,filosofia della scienza
+squali,20,pesci
+superconduttori,20,materiali
+testamento biologico,20,bioetica
+trasporti,20,trasporti
+amazzonia,19,foreste
+elettroni,19,fisica
+emissioni,19,crisi climatica
+formazione,19,scuola
+malattie del sangue,19,DROP
+mascherine,19,covid-19
+nanoparticelle,19,nanotecnologie
+ospedali,19,sanità
+pandemie,19,covid-19
+rapporti,19,DROP
+scimpanzé,19,primati
+sicurezza informatica,19,sicurezza informatica
+architettura,18,arte
+comunicazione animale,18,etologia
+eclissi lunare,18,luna
+fonti rinnovabili,18,energie rinnovabili
+hiv,18,hiv e aids
+infn,18,politica della ricerca
+medicina di genere,18,studi di genere
+microchip,18,elettronica
+migrazioni,18,geopolitica
+minerali,18,geologia
+nutrizione,18,alimentazione
+religione,18,filosofia della scienza
+sla,18,malattie neurodegenerative
+sostanze tossiche,18,inquinamento
+sperimentazioni,18,DROP
+tempo,18,DROP
+trattamenti di fine vita,18,bioetica
+tsunami,18,disastri ambientali
+tubercolosi,18,malattie infettive
+violenza di genere,18,studi di genere
+antico egitto,17,archeologia
+applicazioni,17,DROP
+armi nucleari,17,armamenti
+barriera corallina,17,oceani
+benessere,17,DROP
+benessere animale,17,bioetica
+celiachia,17,malattie autoimmuni
+climatologia,17,crisi climatica
+disfunzioni sessuali,17,sessualità
+emicrania,17,dolore
+festival della scienza,17,mostre ed eventi
+genomica,17,genetica
+giustizia,17,DROP
+malattie autoimmuni,17,malattie autoimmuni
+materia,17,fisica
+modello standard,17,fisica delle particelle
+mummie,17,archeologia
+nanotubi di carbonio,17,DROP
+plutone,17,pianeti
+popolazioni,17,DROP
+radioattività,17,radiazioni
+raggi x,17,radiazioni
+reti neurali,17,intelligenza artificiale
+scienze cognitive,17,neuroscienze
+siccità,17,meteorologia
+staminali,17,cellule staminali
+supernovae,17,stelle
+virus zika,17,virus
+app,16,smartphone
+asma,16,DROP
+astrazeneca,16,covid-19
+bufale,16,disinformazione
+capelli,16,DROP
+crittografia,16,sicurezza informatica
+dislessia,16,neuroscienze
+embrioni,16,procreazione assistita
+estate,16,DROP
+fao,16,DROP
+gamma ray burst,16,astrofisica
+giornalismo,16,comunicazione della scienza
+informazione,16,comunicazione della scienza
+insulina,16,diabete
+melanoma,16,oncologia
+mercurio,16,pianeti
+mobilità,16,mobilità sostenibile
+musei della scienza,16,mostre ed eventi
+omicron,16,covid-19
+open access,16,editoria scientifica
+psoriasi,16,malattie autoimmuni
+sicurezza stradale,16,trasporti
+sonda cassini,16,missioni spaziali
+sostanze d'abuso,16,dipendenze
+test,16,DROP
+tumore al polmone,16,oncologia
+tumori della pelle,16,oncologia
+unicef,16,DROP
+xenotrapianti,16,trapianti
+accesso ai farmaci,15,farmaci
+alcolismo,15,dipendenze
+attività fisica,15,sport
+beni culturali,15,arte
+biologia vegetale,15,biologia
+chemioterapia,15,oncologia
+cioccolato,15,alimentazione
+deforestazione,15,foreste
+diritto,15,DROP
+discriminazioni,15,diritti umani
+elettromagnetismo,15,fisica
+frodi scientifiche,15,editoria scientifica
+galileo galilei,15,DROP
+idrogeno,15,energie rinnovabili
+ingegneria genetica,15,genetica
+intelligenza animale,15,etologia
+meningite,15,malattie infettive
+metalli,15,materiali
+mondo digitale,15,internet
+pipistrelli,15,mammiferi
+polmonite,15,malattie infettive
+protesi,15,robotica
+razzismo,15,diritti umani
+sintomi,15,DROP
+spazio-tempo,15,relatività
+statistica,15,statistica
+terremoto,15,terremoti
+tossicodipendenze,15,dipendenze
+volo,15,aerospazio
+Darwin,14,evoluzione
+ambiente urbano,14,DROP
+aree protette,14,biodiversità
+biomimetica,14,DROP
+carne,14,alimentazione
+chernobyl,14,energia nucleare
+cnr,14,politica della ricerca
+cocaina,14,dipendenze
+cooperazione internazionale,14,DROP
+criminalità,14,DROP
+dengue,14,malattie infettive
+diritti degli animali,14,bioetica
+effetto placebo,14,psicologia
+elefanti,14,mammiferi
+elementi,14,chimica
+energia nucleare,14,energia nucleare
+epatite c,14,malattie infettive
+evoluzionismo,14,evoluzione
+geometria,14,matematica
+gran bretagna,14,DROP
+infezioni batteriche,14,batteri
+malattie sessualmente trasmesse,14,sessualità
+montagna,14,DROP
+oceanografia,14,oceani
+ozono,14,inquinamento
+pari opportunità,14,studi di genere
+percezione,14,neuroscienze
+rapporto medico-paziente,14,sanità
+restauro,14,arte
+ricerca d'italia,14,DROP
+russia,14,DROP
+sbarco sulla luna,14,luna
+sicurezza nucleare,14,energia nucleare
+studi clinici,14,farmaci
+tartarughe,14,rettili
+teatro,14,arte
+tumore alla prostata,14,oncologia
+valutazione,14,DROP
+venezia,14,DROP
+web 2.0,14,internet
+Sars-Cov-2,13,covid-19
+aerodinamica,13,aerospazio
+alieni,13,vita extraterrestre
+anfibi,13,zoologia
+antimateria,13,fisica delle particelle
+artrite reumatoide,13,malattie autoimmuni
+covid,13,covid-19
+deepwater horizon,13,disastri ambientali
+demenze,13,malattie neurodegenerative
+farmaci antidolore,13,dolore
+funghi,13,microbiologia
+hawking,13,DROP
+india,13,DROP
+industria farmaceutica,13,farmaci
+infarto,13,malattie cardiovascolari
+innamoramento,13,psicologia
+malattie croniche,13,DROP
+maternità,13,gravidanza
+microbiota,13,microbioma
+nanomateriali,13,nanotecnologie
+omeopatia,13,DROP
+ornitologia,13,uccelli
+osservazioni,13,DROP
+raffreddore,13,malattie infettive
+ragni,13,zoologia
+riabilitazione,13,DROP
+ricerca europea,13,politica della ricerca
+ritmi circadiani,13,sonno
+scienze della terra,13,terra
+spillover,13,malattie infettive
+startup,13,economia
+teletrasporto,13,fisica quantistica
+uomini,13,DROP
+violenza,13,DROP
+vita artificiale,13,biologia
+vitamine,13,alimentazione
+bioinformatica,12,informatica
+biomeccanica,12,DROP
+carceri,12,bioetica
+colesterolo,12,malattie cardiovascolari
+commissione baleniera,12,cetacei
+disastri,12,disastri ambientali
+etica,12,DROP
+eutanasia,12,bioetica
+festival,12,mostre ed eventi
+fluidodinamica,12,fisica
+ingegneria,12,DROP
+malattia infettive,12,malattie infettive
+malattie respiratorie,12,DROP
+mit,12,DROP
+natale,12,DROP
+omosessualità,12,sessualità
+osteoporosi,12,DROP
+pace,12,geopolitica
+particelle elementari,12,fisica delle particelle
+pinguini,12,uccelli
+schizofrenia,12,salute mentale
+selezione naturale,12,evoluzione
+spermatozoi,12,procreazione assistita
+spesa sanitaria,12,sanità
+stamina,12,cellule staminali
+superluna,12,luna
+telefonini,12,smartphone
+topi,12,mammiferi
+tossicologia,12,inquinamento
+ue,12,geopolitica
+venere,12,pianeti
+alluvioni,11,disastri ambientali
+analisi genetiche,11,genetica
+antitumorali,11,oncologia
+atomo,11,fisica
+biocarburanti,11,energie rinnovabili
+biotech,11,biotecnologie
+buco nero,11,buchi neri
+caccia alle balene,11,cetacei
+calcolo distribuito,11,informatica
+campi elettromagnetici,11,radiazioni
+celle solari,11,energie rinnovabili
+contaminanti,11,inquinamento
+cultura scientifica,11,comunicazione della scienza
+doping,11,sport
+droni,11,robotica
+ematologia,11,DROP
+enea,11,DROP
+epistemologia,11,filosofia della scienza
+estinzioni di massa,11,specie a rischio
+fecondazione,11,procreazione assistita
+fobie,11,psicologia
+giochi,11,DROP
+lavoro e salute,11,lavoro
+medici senza frontiere,11,DROP
+medicina narrativa,11,DROP
+monitoraggio sismico,11,terremoti
+morbillo,11,malattie infettive
+mortalità infantile,11,pediatria
+neuropsicologia,11,neuroscienze
+open data,11,DROP
+paleozoologia,11,zoologia
+politica internazionale,11,geopolitica
+raccolta differenziata,11,rifiuti
+recettori sensoriali,11,DROP
+riproduzione sessuata,11,DROP
+rischi ambientali,11,inquinamento
+rischio cardiovascolare,11,malattie cardiovascolari
+santuario dei cetacei,11,cetacei
+sclerosi laterale amiotrofica,11,malattie neurodegenerative
+sistemi complessi,11,fisica
+social,11,social network
+stelle di neutroni,11,stelle
+storia della tecnologia,11,storia della scienza
+supercomputer,11,informatica
+talassemia,11,malattie rare
+termodinamica,11,fisica
+tettonica,11,geologia
+titano,11,pianeti
+uragani,11,disastri ambientali
+Tutto quello che dice la scienza su Sonno&amp;Cervello,10,neuroscienze
+agricoltura biologica,10,agricoltura
+antiossidanti,10,alimentazione
+archeoantropologia,10,antropologia
+arte primitiva,10,arte
+artico,10,antartide
+astrobiologia,10,vita extraterrestre
+biologia della conservazione,10,biologia
+colera,10,malattie infettive
+comunicazioni satellitari,10,satelliti
+consumatori,10,DROP
+distrofia di duchenne,10,malattie rare
+disturbi alimentari,10,salute mentale
+efficienza energetica,10,energia
+fecondazione assistita,10,procreazione assistita
+formiche,10,insetti
+fotonica,10,ottica
+genetica di popolazione,10,genetica
+genetica umana,10,genetica
+gps,10,satelliti
+impatto ambientale,10,inquinamento
+imprese,10,economia
+incidenti,10,DROP
+iraq,10,geopolitica
+mari,10,oceani
+medio oriente,10,geopolitica
+modelli matematici,10,matematica
+nanoscienze,10,DROP
+oceano,10,oceani
+percezione del rischio,10,psicologia
+processi cognitivi,10,neuroscienze
+protocollo di kyoto,10,crisi climatica
+pulsar,10,stelle
+referendum,10,DROP
+rete,10,internet
+risorse idriche,10,acqua
+scienze forensi,10,DROP
+shuttle,10,missioni spaziali
+ucraina,10,geopolitica
+unesco,10,DROP
+urologia,10,DROP
+aracnidi,9,zoologia
+armi biologiche,9,armamenti
+batterie,9,energia
+cambiamento climatico,9,crisi climatica
+cavalli,9,mammiferi
+combustibili fossili,9,energia
+coralli,9,oceani
+cure palliative,9,sanità
+delfini,9,cetacei
+deontologia medica,9,bioetica
+disarmo,9,armamenti
+disarmo nucleare,9,energia nucleare
+divulgazione scientifica,9,comunicazione della scienza
+energia oscura,9,materia oscura
+eso,9,telescopi
+farfalle,9,insetti
+fenomeni atmosferici,9,meteorologia
+fisiologia animale,9,zoologia
+fusione fredda,9,fusione nucleare
+galileo,9,DROP
+gioco,9,DROP
+groenlandia,9,DROP
+hubble,9,telescopi
+illusioni ottiche,9,ottica
+incendi,9,disastri ambientali
+legge 194,9,bioetica
+long-covid,9,covid-19
+lotta al terrorismo,9,geopolitica
+malattie mentali,9,salute mentale
+medici,9,sanità
+menopausa,9,salute femminile
+mimetismo,9,etologia
+modelli,9,DROP
+nuove frontiere,9,DROP
+oftalmologia,9,DROP
+onde elettromagnetiche,9,radiazioni
+perseverance,9,marte
+polimeri,9,materiali
+politica estera,9,geopolitica
+processi infiammatori,9,DROP
+programmi di screening,9,prevenzione
+pubblicazioni,9,editoria scientifica
+sars,9,malattie infettive
+specie,9,DROP
+stelle cadenti,9,asteroidi
+sudafrica,9,DROP
+televisione,9,media
+tortura,9,diritti umani
+tumore,9,oncologia
+uranio impoverito,9,energia nucleare
+vivisezione,9,bioetica
+3D,8,stampa 3d
+anticorpi,8,sistema immunitario
+biologia animale,8,biologia
+biologia dello sviluppo,8,biologia
+bionica,8,robotica
+bracconaggio,8,specie a rischio
+brasile,8,DROP
+bse,8,malattie infettive
+cartografia,8,DROP
+colori,8,DROP
+congo,8,DROP
+crostacei,8,zoologia
+curiosità,8,DROP
+diagnosi genetica,8,diagnostica
+distrofia muscolare,8,malattie rare
+editoria,8,editoria scientifica
+elon musk,8,spacex
+emofilia,8,malattie rare
+endocrinologia,8,DROP
+estinzione dei dinosauri,8,dinosauri
+fame nel mondo,8,geopolitica
+fibra ottica,8,ottica
+filogenesi,8,evoluzione
+finanza,8,economia
+giornata mondiale dell'acqua,8,acqua
+globalizzazione,8,economia
+grandi opere,8,DROP
+homo erectus,8,paleoantropologia
+informazione scientifica,8,comunicazione della scienza
+ingegneria meccanica,8,DROP
+inquinamento acustico,8,inquinamento
+invecchiamento cellulare,8,invecchiamento
+iss,8,stazione spaziale internazionale
+libia,8,geopolitica
+lotta alla droga,8,dipendenze
+manifestazioni,8,DROP
+meccanica,8,fisica
+medicina non convenzionale,8,DROP
+meteo,8,meteorologia
+millennium development goals,8,DROP
+mitocondri,8,biologia
+molluschi,8,zoologia
+mucca pazza,8,malattie infettive
+mutilazioni genitali femminili,8,studi di genere
+neuroscienza,8,neuroscienze
+orologi atomici,8,fisica
+palestina,8,geopolitica
+perù,8,DROP
+polemiche,8,DROP
+poliomielite,8,malattie infettive
+psicologia cognitiva,8,neuroscienze
+psicoterapie,8,psicologia
+radiazioni nucleari,8,radiazioni
+radioastronomia,8,astronomia
+raee,8,rifiuti
+sanità usa,8,sanità
+scienza e letteratura,8,DROP
+scuole,8,scuola
+sicurezza aerea,8,trasporti
+silicio,8,materiali
+sindrome dei balcani,8,armamenti
+sorveglianza epidemiologica,8,prevenzione
+specie a rischio,8,specie a rischio
+stili di vita,8,DROP
+storia della matematica,8,matematica
+strategie,8,DROP
+sviluppo embrionale,8,biologia
+telefonia mobile,8,smartphone
+test di laboratorio,8,diagnostica
+un anno di scienza,8,DROP
+viaggi,8,DROP
+anestetici,7,farmaci
+anniversari,7,DROP
+atomica,7,armamenti
+biomateriali,7,materiali
+calcio e scienza,7,sport
+calvizie,7,DROP
+carbonio,7,chimica
+cervelletto,7,neuroscienze
+competizioni,7,DROP
+copyright,7,DROP
+corea di huntington,7,malattie neurodegenerative
+cromosomi,7,genetica
+demenza senile,7,malattie neurodegenerative
+diossina,7,inquinamento
+donazioni d'organo,7,trapianti
+ecomafia,7,DROP
+edilizia,7,DROP
+epatite b,7,malattie infettive
+estinzione,7,specie a rischio
+etologia cognitiva,7,etologia
+fegato,7,DROP
+felicità,7,psicologia
+fisica teorica,7,fisica
+fonti alternative,7,energie rinnovabili
+francia,7,DROP
+geografia,7,DROP
+ginecologia,7,salute femminile
+glifosato,7,agricoltura
+hardware,7,informatica
+hpv,7,malattie infettive
+ignobel,7,DROP
+il confine,7,DROP
+incidenti stradali,7,trasporti
+industria e ambiente,7,economia
+inquinamento indoor,7,inquinamento
+inquinamento luminoso,7,inquinamento
+invalsi,7,DROP
+invenzioni,7,DROP
+israele,7,geopolitica
+istituto superiore di sanità,7,sanità
+kepler,7,esopianeti
+malattie,7,DROP
+metamateriali,7,materiali
+mineralogia,7,geologia
+neuroimaging,7,neuroscienze
+neuropsichiatria,7,neuroscienze
+nuove terapie,7,farmaci
+origine della vita,7,evoluzione
+ossa,7,DROP
+paleobotanica,7,botanica
+parassiti,7,microbiologia
+parmitano,7,astronauti
+parola ai lettori,7,DROP
+polmoni,7,DROP
+pregiudizi,7,DROP
+progetti europei,7,DROP
+rane,7,zoologia
+riforma moratti,7,DROP
+risonanza magnetica,7,diagnostica
+rna,7,genetica
+salute maschile,7,DROP
+samantha cristoforetti,7,astronauti
+sapori,7,DROP
+simbiosi,7,DROP
+sindrome di down,7,genetica
+spiaggiamenti,7,cetacei
+stati uniti,7,DROP
+suicidio,7,salute mentale
+telescopio spaziale Webb,7,telescopi
+telethon,7,malattie rare
+terapia del dolore,7,dolore
+tessuti intelligenti,7,materiali
+traffico di animali,7,specie a rischio
+trasfusioni,7,DROP
+tumore al colon,7,oncologia
+uccelli migratori,7,uccelli
+vertebrati,7,zoologia
+aiuti allo sviluppo,6,DROP
+analisi forense,6,DROP
+anemia,6,DROP
+antiretrovirali,6,hiv e aids
+artemis,6,luna
+astrochimica,6,chimica
+astronautica,6,astronauti
+big data,6,informatica
+birra,6,alimentazione
+caldo,6,crisi climatica
+carriere scientifiche,6,politica della ricerca
+cefalee,6,dolore
+censura,6,DROP
+centrali elettriche,6,energia
+colombia,6,DROP
+commissione europea,6,DROP
+consumi,6,DROP
+coscienza,6,neuroscienze
+danza,6,arte
+degenerazione maculare,6,DROP
+diagnosi,6,diagnostica
+e-commerce,6,internet
+enrico fermi,6,DROP
+fantascienza,6,DROP
+fermilab,6,fisica delle particelle
+fisica e matematica,6,fisica
+fisiologia vegetale,6,botanica
+flora,6,botanica
+fuga di cervelli,6,politica della ricerca
+fumo e tumori,6,oncologia
+genere,6,studi di genere
+genetica vegetale,6,genetica
+genoma umano,6,genetica
+genova,6,DROP
+gorilla,6,primati
+infezione,6,malattie infettive
+infrastrutture,6,DROP
+insegnamento,6,scuola
+integratori,6,alimentazione
+interviste,6,DROP
+intolleranze alimentari,6,alimentazione
+ispra,6,DROP
+james webb space telescope,6,telescopi
+juno,6,pianeti
+legno,6,DROP
+lucertole,6,rettili
+macachi,6,mammiferi
+malattie neglette,6,malattie infettive
+medicina dello sport,6,sport
+metano,6,DROP
+morbo di creutzfeldt - jakob,6,malattie neurodegenerative
+msf,6,DROP
+numeri primi,6,matematica
+occhio,6,DROP
+oculistica,6,DROP
+olografia,6,DROP
+paleoclimatologia,6,geologia
+parchi,6,biodiversità
+patologie respiratorie,6,DROP
+perseidi,6,DROP
+pesca illegale,6,oceani
+pompei,6,archeologia
+proliferazione nucleare,6,energia nucleare
+protoni,6,fisica delle particelle
+prototipi,6,DROP
+regno unito,6,DROP
+riconoscimenti,6,DROP
+rifiuti nucleari,6,rifiuti
+risonanza magnetica funzionale,6,diagnostica
+semiconduttori,6,materiali
+serie numeriche,6,DROP
+sistemi sanitari,6,sanità
+statistiche,6,statistica
+stelle massicce,6,stelle
+tardigradi,6,zoologia
+tav,6,DROP
+tempeste solari,6,sole
+terapie non convenzionali,6,DROP
+traumi sportivi,6,sport
+tumore alle ovaie,6,oncologia
+turing,6,informatica
+urbanistica,6,DROP
+vegetarianesimo,6,alimentazione
+vesuvio,6,vulcani
+via panisperna,6,storia della scienza
+vino,6,alimentazione
+Primavera,5,DROP
+acufene,5,DROP
+adriatico,5,mediterraneo
+allevamenti,5,agricoltura
+alte energie,5,fisica delle particelle
+amianto,5,inquinamento
+artrosi,5,DROP
+asma allergica,5,sistema immunitario
+aterosclerosi,5,malattie cardiovascolari
+aurore,5,DROP
+bicicletta,5,mobilità sostenibile
+biomedicina,5,DROP
+biosicurezza,5,DROP
+biotessuti,5,DROP
+bulimia e anoressia,5,salute mentale
+cacao,5,alimentazione
+cannabidiolo,5,dipendenze
+carie,5,DROP
+caso englaro,5,bioetica
+chimica organica,5,chimica
+clima e salute,5,crisi climatica
+clonazione umana,5,biotecnologie
+coccodrilli,5,rettili
+comitato nazionale di bioetica,5,bioetica
+cooperazione,5,DROP
+corea del nord,5,geopolitica
+desertificazione,5,crisi climatica
+dispositivi medici,5,DROP
+dissesto idrogeologico,5,geologia
+dolore cronico,5,dolore
+drosophila,5,insetti
+ecologia ambientale,5,ecologia
+economia e ambiente,5,economia
+educazione ambientale,5,scuola
+entanglement,5,fisica quantistica
+ercolano,5,archeologia
+esperimenti,5,DROP
+feromoni,5,etologia
+fibrosi cistica,5,malattie rare
+fiori,5,piante
+fisica nucleare,5,fisica
+frutta,5,alimentazione
+futuro,5,DROP
+green economy,5,economia
+i giovani e l'alcol,5,dipendenze
+ict,5,informatica
+immunità di gregge,5,vaccini
+incontri,5,DROP
+influenza suina,5,influenza
+investimenti,5,DROP
+islam,5,DROP
+legambiente,5,ecologia
+letteratura scientifica,5,editoria scientifica
+lettura,5,DROP
+libertà di stampa,5,diritti umani
+linguaggio dei segni,5,linguaggio
+lipu,5,uccelli
+lockdown,5,covid-19
+long covid,5,covid-19
+lupi,5,mammiferi
+lupo,5,mammiferi
+master,5,DROP
+maya,5,archeologia
+meduse,5,zoologia
+messico,5,DROP
+microsoft,5,informatica
+mir,5,DROP
+mortalità,5,DROP
+multimedia,5,DROP
+musei virtuali,5,mostre ed eventi
+nefrologia,5,DROP
+neve,5,DROP
+occupazione,5,lavoro
+odori,5,neuroscienze
+oetzi,5,archeologia
+oncogenesi,5,DROP
+origine vita,5,evoluzione
+ortopedia,5,DROP
+pakistan,5,DROP
+pancreas,5,DROP
+pannelli solari,5,energie rinnovabili
+peer review,5,editoria scientifica
+premio cartesio,5,DROP
+pressione antropica,5,DROP
+progetto genoma,5,genetica
+proibizionismo,5,DROP
+protezione civile,5,disastri ambientali
+psicofarmaci,5,farmaci
+psicologia. sessuologia,5,sessualità
+pubblica amministrazione,5,DROP
+puglia,5,DROP
+raggi UVA,5,DROP
+retinite pigmentosa,5,DROP
+retinopatie,5,DROP
+reumatologia,5,DROP
+riviste,5,editoria scientifica
+scoiattoli,5,mammiferi
+sigarette,5,fumo
+sistemi extrasolari,5,esopianeti
+sonde,5,missioni spaziali
+sostanze chimiche,5,chimica
+spaceX,5,spacex
+specie alloctone,5,biodiversità
+stimolazione cerebrale,5,neuroscienze
+stonehenge,5,archeologia
+storia delle specie,5,evoluzione
+storia romana,5,archeologia
+strumenti,5,DROP
+sviluppo,5,DROP
+tecnologia laser,5,ottica
+tecnologia spaziale,5,aerospazio
+telemedicina,5,sanità
+telescopio,5,telescopi
+terza età,5,DROP
+tumore alla cervice,5,oncologia
+turismo spaziale,5,aerospazio
+università e imprese,5,economia
+vaiolo delle scimmie,5,malattie infettive
+vegetali,5,botanica
+vita su marte,5,marte
+volontariato,5,DROP
+web semantico,5,internet
+wireless,5,internet
+zootecnia,5,agricoltura
+Aids,4,hiv e aids
+adroterapia,4,oncologia
+alopecia,4,DROP
+alpi,4,DROP
+anidride carbonica,4,crisi climatica
+anno polare internazionale,4,DROP
+antropocene,4,crisi climatica
+arresto cardiaco,4,malattie cardiovascolari
+articoli scientifici,4,antartide
+asia,4,DROP
+aviazione,4,aerospazio
+avorio,4,specie a rischio
+balcani,4,DROP
+batterie al litio,4,batteri
+bioluminescenza,4,DROP
+biometria,4,DROP
+bonifiche,4,DROP
+calamari giganti,4,zoologia
+cardiochirurgia,4,malattie cardiovascolari
+cielo,4,astronomia
+cirrosi epatica,4,DROP
+coma,4,DROP
+complessità,4,DROP
+cosmetici,4,DROP
+eclissi solare,4,sole
+economia aziendale,4,economia
+economia e sviluppo,4,economia
+elettrosmog,4,inquinamento
+emergenze,4,DROP
+encelado,4,sistema solare
+enciclopedie,4,DROP
+endometriosi,4,salute femminile
+energia eolica,4,energie rinnovabili
+epidemia,4,malattie infettive
+epidemie animali,4,malattie infettive
+esperimento borexino,4,fisica delle particelle
+esportazioni,4,sport
+farfalle monarca,4,insetti
+farmaci contraffatti,4,farmaci
+finanziamenti,4,politica della ricerca
+fisica dei solidi,4,fisica
+fisioterapia,4,DROP
+fitoplancton,4,oceani
+foche,4,mammiferi
+fotosintesi,4,botanica
+fumo passivo,4,fumo
+galapagos,4,evoluzione
+genitori,4,DROP
+geochimica,4,chimica
+ginnastica,4,DROP
+giorno della memoria,4,memoria
+giovani scienziati,4,DROP
+globuli rossi,4,DROP
+guerra all'iraq,4,geopolitica
+gusto,4,DROP
+h1n1,4,influenza
+hi-tech,4,DROP
+iaea,4,energia nucleare
+idee,4,DROP
+immunodeficienza,4,sistema immunitario
+impollinazione,4,insetti
+inaf,4,astronomia
+incendi boschivi,4,disastri ambientali
+ingegneria aeronautica,4,aerospazio
+ingegneria biomedica,4,DROP
+ingv,4,terremoti
+insight,4,marte
+insonnia,4,sonno
+iran,4,DROP
+isole di plastica,4,plastica
+laboratori del gran sasso,4,fisica delle particelle
+le origini,4,evoluzione
+legge finanziaria,4,economia
+lenti a contatto,4,DROP
+lesioni spinali,4,DROP
+lfas,4,DROP
+linfoma,4,oncologia
+mammiferi marini,4,mammiferi
+mammografia,4,oncologia
+medicina estetica,4,DROP
+medicina forense,4,DROP
+medicina tradizionale,4,DROP
+medioevo,4,DROP
+microscopi ottici,4,ottica
+microstrutture,4,DROP
+miele,4,alimentazione
+milano,4,DROP
+narcolessia,4,DROP
+nespoli,4,astronauti
+neuroblastoma,4,neuroscienze
+neuroni specchio,4,neuroscienze
+nobel 2017,4,premi nobel
+nuovi dispositivi,4,DROP
+odontoiatria,4,DROP
+olanda,4,DROP
+optoelettronica,4,elettronica
+organismi transgenici,4,ogm
+ozonosfera,4,inquinamento
+pazienti,4,DROP
+perdere peso,4,DROP
+pfas,4,inquinamento
+planetario,4,astronomia
+podcast,4,DROP
+poli,4,antartide
+polo nord,4,antartide
+previsioni,4,DROP
+prioni,4,malattie neurodegenerative
+probabilità,4,statistica
+proposte,4,DROP
+psichedelia,4,dipendenze
+psicobiologia,4,biologia
+psicolinguistica,4,linguaggio
+psicologia sociale,4,social network
+punta perotti,4,DROP
+quantistica,4,fisica quantistica
+quasar,4,galassie
+quiz,4,DROP
+riforma universitaria,4,università
+risorse,4,DROP
+sahara,4,DROP
+salute. sviluppo sostenibile,4,DROP
+scienza a teatro,4,arte
+scimmie,4,primati
+sostanze psicotrope,4,dipendenze
+sovrappopolazione,4,DROP
+spagna,4,DROP
+specie protette,4,specie a rischio
+spedizioni scientifiche,4,esplorazioni
+storia della terra,4,terra
+superconduttività,4,materiali
+tassonomia,4,biologia
+tatuaggi,4,DROP
+telerilevamento,4,satelliti
+test diagnostici,4,diagnostica
+test nucleari,4,armamenti
+testimonianze,4,DROP
+tibet,4,DROP
+traffico,4,inquinamento
+trapianto,4,trapianti
+trento,4,DROP
+tripofobia,4,DROP
+trombosi,4,malattie cardiovascolari
+uccelli preistorici,4,uccelli
+uganda,4,DROP
+unioni civili,4,DROP
+valanghe,4,DROP
+vasi sanguigni,4,DROP
+velociraptor,4,dinosauri
+veterinaria,4,animali domestici
+virus informatici,4,informatica
+vitamina c,4,alimentazione
+zoonosi,4,malattie infettive
+2019,3,DROP
+Bpco,3,DROP
+Umberto Guidoni,3,DROP
+acidificazione degli oceani,3,oceani
+adhd,3,DROP
+agopuntura,3,DROP
+analisi statistica,3,statistica
+anemia mediterranea,3,mediterraneo
+anticorpi monoclonali,3,DROP
+antrace,3,DROP
+archeobiologia,3,biologia
+archeologia subacquea,3,archeologia
+arteriosclerosi,3,DROP
+balene franche,3,cetacei
+banda larga,3,DROP
+bennu,3,DROP
+biologia computazionale,3,biologia
+bipedismo,3,DROP
+bonobo,3,DROP
+boschi,3,DROP
+botulino,3,DROP
+calendario gregoriano,3,DROP
+calore,3,DROP
+campo magnetico,3,DROP
+candida auris,3,DROP
+cardiopatie,3,malattie cardiovascolari
+caso di bella,3,DROP
+catastrofi,3,disastri ambientali
+cecità,3,DROP
+celle solari organiche,3,DROP
+cerere,3,DROP
+cibernetica,3,DROP
+cites,3,DROP
+citizen science,3,DROP
+città della scienza,3,DROP
+cloud,3,DROP
+colloidi,3,DROP
+conquista dello spazio,3,DROP
+consultori,3,DROP
+corea del sud,3,DROP
+creazionismo,3,chimica
+cristallografia,3,DROP
+deriva dei continenti,3,DROP
+detriti spaziali,3,DROP
+disinfettanti,3,DROP
+distrofie,3,DROP
+domesticazione,3,DROP
+domotica,3,DROP
+ecocarburanti,3,DROP
+ecuador,3,DROP
+egitto,3,archeologia
+embriologia,3,DROP
+encefalopatie,3,DROP
+enigmistica,3,DROP
+epatiti,3,DROP
+ere glaciali,3,DROP
+eruzioni solari,3,DROP
+escursionismo,3,DROP
+esplosivi,3,DROP
+fake news,3,disinformazione
+farmaci a basso costo,3,farmaci
+farmacie online,3,internet
+fauna,3,DROP
+filosofia della biologia,3,biologia
+fisiologia neurale,3,DROP
+formazione sanitaria,3,sanità
+free software,3,informatica
+fridaysforfuture,3,DROP
+fusione,3,fusione nucleare
+germania,3,DROP
+ghiacciai,3,crisi climatica
+giornali,3,media
+giovani,3,DROP
+glaucoma,3,DROP
+glutine,3,DROP
+grandi progetti,3,DROP
+guerre stellari,3,stelle
+ibm,3,DROP
+igiene domestica,3,prevenzione
+impollinatori,3,DROP
+impotenza,3,DROP
+impronte digitali,3,DROP
+in laboratorio,3,DROP
+industria italiana,3,economia
+infanzia,3,pediatria
+infezioni fungine,3,malattie infettive
+infiammazione,3,DROP
+influenza a,3,influenza
+infm,3,DROP
+infrarosso,3,DROP
+ingegneria chimica,3,chimica
+inquinamento mare,3,oceani
+inverno,3,DROP
+islanda,3,DROP
+ketamina,3,DROP
+laboratori,3,DROP
+lente gravitazionale,3,relatività
+leoni,3,mammiferi
+luce di sincrotrone,3,DROP
+madagascar,3,DROP
+mafia,3,DROP
+malattia di duchenne,3,DROP
+mappa,3,DROP
+mappe,3,DROP
+mare del nord,3,oceani
+marketing,3,DROP
+merry science,3,DROP
+metrologia,3,DROP
+midollo osseo,3,DROP
+migranti,3,geopolitica
+monumenti,3,DROP
+nanomacchine,3,DROP
+napalm,3,DROP
+navigazione,3,DROP
+navigazione satellitare,3,satelliti
+neolitico,3,DROP
+network,3,DROP
+neurochirurgia,3,neuroscienze
+niger,3,DROP
+nuovi elementi,3,DROP
+olio palma,3,alimentazione
+ong,3,DROP
+opportunity,3,DROP
+orche,3,DROP
+orientamento,3,DROP
+orso,3,mammiferi
+paleogenetica,3,genetica
+pappagalli,3,DROP
+parodontite,3,DROP
+particolato,3,antartide
+parto,3,gravidanza
+paure,3,DROP
+plasma,3,DROP
+politecnico di milano,3,DROP
+polo sud,3,antartide
+prevenzione cardiovascolare,3,malattie cardiovascolari
+processi industriali,3,economia
+programmi di ricerca,3,DROP
+programmi tv,3,media
+psicoanalisi,3,DROP
+quotidiani online,3,internet
+radio,3,media
+radiofrequenza,3,DROP
+razzi,3,aerospazio
+reati sessuali,3,sessualità
+reazioni,3,chimica
+reportage,3,DROP
+respirazione,3,DROP
+riforme,3,DROP
+rifugiati,3,DROP
+rischio radiologico,3,DROP
+scienza e pace,3,DROP
+sclerosi,3,DROP
+semantica,3,DROP
+serpenti,3,rettili
+shopping,3,DROP
+sinkhole,3,DROP
+sismi,3,DROP
+sistemi microfluidici,3,DROP
+siv,3,DROP
+sma,3,DROP
+sonda,3,missioni spaziali
+specie invasive,3,DROP
+spettroscopia,3,DROP
+stephen jay gould,3,DROP
+sterilità,3,DROP
+stimolazione nervosa,3,DROP
+stretto di messina,3,DROP
+sud america,3,DROP
+superfluidità,3,DROP
+supersolido,3,DROP
+sviluppo - demografia,3,DROP
+telomeri,3,DROP
+teoria dei giochi,3,DROP
+termoelettricità,3,DROP
+terza dose,3,DROP
+thailandia,3,DROP
+tigri,3,DROP
+toscana,3,DROP
+trasferimento tecnologico,3,DROP
+traumi infantili,3,DROP
+tumore al fegato,3,oncologia
+turchia,3,DROP
+tutela dell'ambiente,3,DROP
+ulcera,3,DROP
+unep,3,DROP
+uomo di Altamura,3,DROP
+uranio,3,energia nucleare
+vaiolo,3,DROP
+wikileaks,3,DROP
+2020,2,DROP
+2021,2,DROP
+5G,2,DROP
+Blue Moon,2,DROP
+abitare marte,2,marte
+acne,2,DROP
+aerosol,2,DROP
+alberi,2,piante
+algoritmi,2,informatica
+allattamento,2,DROP
+ande,2,DROP
+antidoping,2,sport
+archeozoologia,2,zoologia
+asi,2,missioni spaziali
+atomi,2,DROP
+atrofia muscolare spinale,2,DROP
+attacchi di panico,2,DROP
+bacini idrici,2,acqua
+batteri marini,2,oceani
+batteriofagi,2,batteri
+biblioteche virtuali,2,DROP
+bioacustica,2,DROP
+bioetica e trapianti,2,trapianti
+bioparchi,2,DROP
+bioremediation,2,DROP
+bolle di sapone,2,DROP
+capodogli,2,DROP
+carburanti,2,DROP
+case intelligenti,2,DROP
+caso welby,2,DROP
+cassini,2,DROP
+cecenia,2,DROP
+celle a combustibile,2,DROP
+chiralità,2,DROP
+cibi ultra-processati,2,DROP
+climatologia - storia,2,DROP
+clonazione terapeutica,2,biotecnologie
+coleottteri,2,DROP
+conoscenza,2,DROP
+corea,2,DROP
+corona solare,2,sole
+cosmo,2,DROP
+costa concordia,2,DROP
+craig venter,2,DROP
+creatività,2,DROP
+crew dragon,2,DROP
+cybercrimine,2,sicurezza informatica
+cybersicurezza,2,sicurezza informatica
+darfur,2,DROP
+denunce,2,DROP
+dermatite atopica,2,DROP
+diamante,2,DROP
+dormire,2,DROP
+econofisica,2,fisica
+ecosistemi a rischio,2,DROP
+editing,2,DROP
+efficienza,2,DROP
+emorragie,2,DROP
+empatia,2,DROP
+endosimbiosi,2,DROP
+entropia,2,DROP
+eroina,2,DROP
+errori medici,2,DROP
+eurobarometro,2,DROP
+eventi astronomici 2025,2,mostre ed eventi
+exomars,2,DROP
+farmaci e bambini,2,pediatria
+farmaci negati,2,farmaci
+fast radio burst,2,media
+ferrara,2,DROP
+firenze,2,DROP
+fisica matematica,2,fisica
+fitosanitari,2,sanità
+frattali,2,DROP
+frutta secca,2,DROP
+gadgets,2,DROP
+gastronomia,2,astronomia
+gastronomia molecolare,2,astronomia
+geminidi,2,DROP
+gender gap,2,donne e scienza
+gene,2,genetica
+geolocalizzazione,2,DROP
+geometria applicata,2,matematica
+geotermia,2,DROP
+giorgio parisi,2,DROP
+giornata mondiale dell'ambiente,2,DROP
+giurassico,2,DROP
+glaciologia,2,DROP
+gli oscar di Science 1998,2,DROP
+global fund,2,DROP
+governo,2,DROP
+grecia,2,DROP
+gruppi sanguigni,2,DROP
+hacker,2,sicurezza informatica
+hard disk,2,DROP
+herpes,2,DROP
+hitech,2,DROP
+homo di denisova,2,paleoantropologia
+hong kong,2,DROP
+ibernazione,2,DROP
+idrocarburi,2,DROP
+ignobel 2004,2,premi nobel
+immunizzazione,2,DROP
+impero romano,2,DROP
+impronta ecologica,2,ecologia
+indice globale della fame,2,DROP
+industria e sicurezza,2,economia
+information technology,2,DROP
+infortuni,2,DROP
+ingegneria elettronica,2,elettronica
+inquinamento spaziale,2,inquinamento
+inseminazione artificiale,2,DROP
+interventi,2,DROP
+ionizzazione,2,DROP
+ipovedenti,2,DROP
+ips,2,DROP
+istituto mario negri,2,DROP
+latte,2,alimentazione
+lattobacilli,2,DROP
+libri antichi,2,libri
+limiti di velocità,2,DROP
+lista rossa,2,DROP
+magnetismo,2,DROP
+majorana,2,DROP
+malattia del sonno,2,sonno
+malattie infiammatorie croniche intestinali,2,DROP
+malattie psichiatriche,2,salute mentale
+mar nero,2,DROP
+mars polar lander,2,marte
+mascherine di comunità,2,DROP
+materiali ecologici,2,ecologia
+materiali piezoelettrici,2,materiali
+matrimonio,2,DROP
+medicina d'emergenza,2,DROP
+medicina evoluzionista,2,evoluzione
+medicina perinatale,2,DROP
+memoria emotiva,2,memoria
+menopausa precoce,2,salute femminile
+mestruazioni,2,salute femminile
+microcredito,2,DROP
+microelettronica,2,elettronica
+militari,2,armamenti
+miniere,2,DROP
+miopia,2,DROP
+mobile computing,2,DROP
+molecole inorganiche,2,chimica
+molecole organiche,2,chimica
+musicoterapia,2,DROP
+nanostrutture,2,DROP
+nato,2,geopolitica
+nazisti,2,DROP
+nematodi,2,DROP
+nepal,2,DROP
+neutroni lenti,2,DROP
+nigeria,2,DROP
+notizie,2,DROP
+numeri,2,DROP
+nuova zelanda,2,DROP
+nuove leghe,2,DROP
+nuove regole,2,DROP
+nutraceutica,2,DROP
+oncologia molecolare,2,oncologia
+ontogenesi,2,DROP
+open source,2,DROP
+oppioidi,2,dipendenze
+orecchio,2,DROP
+orgasmo,2,DROP
+orologio biologico,2,biologia
+paradossi,2,DROP
+paralisi,2,DROP
+paraplegia spastica,2,DROP
+passaggi di fase,2,DROP
+patologie rare,2,DROP
+pechino,2,DROP
+peste suina,2,DROP
+pokemon go,2,DROP
+pollini,2,DROP
+polpi,2,DROP
+polpo,2,DROP
+ponte sullo stretto,2,DROP
+positroni,2,DROP
+privatizzazioni,2,DROP
+profughi,2,geopolitica
+progeria,2,DROP
+prurito,2,DROP
+psicologia animale,2,psicologia
+psicologia infantile,2,psicologia
+raggi ultravioletti,2,DROP
+respirazione artificiale,2,DROP
+reti cellulari,2,smartphone
+revisioni,2,DROP
+rifiuti spaziali,2,rifiuti
+rinascimento,2,DROP
+riso,2,DROP
+risparmio,2,DROP
+roditori,2,mammiferi
+sarcoma di kaposi,2,DROP
+sardegna,2,DROP
+serpenti giganti,2,rettili
+seta,2,DROP
+seveso,2,DROP
+shoah,2,DROP
+sicilia,2,DROP
+sifilide,2,DROP
+simmetria,2,DROP
+sinapsi,2,DROP
+sindrome di asperger,2,DROP
+sissa,2,DROP
+sistema urinario,2,DROP
+sistemi computazionali,2,DROP
+socio-microbiologia,2,microbiologia
+soft robot,2,robotica
+solidarietà,2,DROP
+somalia,2,DROP
+specie rare,2,DROP
+spettacoli,2,DROP
+spoletoscienza,2,DROP
+stella,2,stelle
+storytelling,2,DROP
+strasburgo,2,DROP
+strutture biologiche,2,biologia
+sudan,2,DROP
+suicidio assistito,2,DROP
+suono,2,musica
+svezia,2,DROP
+sviluppo - economia,2,economia
+tabagismo,2,DROP
+tai chi,2,DROP
+temperatura,2,DROP
+teoria della mente,2,DROP
+terraformazione,2,DROP
+tessile,2,DROP
+tessuto osseo,2,DROP
+test genetici,2,genetica
+test salivari,2,DROP
+torri gemelle,2,DROP
+trapianto fecale,2,trapianti
+trasferimento dati,2,DROP
+traumi ossei,2,DROP
+tribunale onu,2,geopolitica
+trieste,2,DROP
+tumore all'utero,2,oncologia
+tv,2,media
+ufo,2,DROP
+uomo,2,DROP
+veicoli,2,DROP
+violenze sui minori,2,DROP
+voyager,2,DROP
+wearable,2,DROP
+yoga,2,DROP
+zebrafish,2,DROP
+zecche,2,DROP
+zucchero,2,alimentazione
+2015,1,DROP
+2022,1,DROP
+2023,1,DROP
+Bahamas,1,DROP
+Cavalli Sforza,1,DROP
+Dj Fabo,1,DROP
+Green Fluorescent Protein,1,DROP
+Henry Cavendish,1,DROP
+Ignatz Sommelweis,1,DROP
+LLM,1,DROP
+MERS-CoV,1,DROP
+SSN,1,DROP
+Shackleton,1,DROP
+Shangai expo,1,DROP
+Solar dynamics observatory (Sdo),1,DROP
+Xisha Island,1,DROP
+abbronzatura,1,DROP
+acceleratore,1,fisica delle particelle
+acquedotti,1,DROP
+adozioni,1,DROP
+airc,1,DROP
+aism,1,DROP
+alaska,1,DROP
+alpinismo,1,DROP
+amaurosi congenita di leber,1,DROP
+amazon,1,DROP
+ambliopia,1,DROP
+amfetamine,1,DROP
+andrologia,1,DROP
+aneurisma,1,DROP
+angiosperme,1,DROP
+anguille,1,DROP
+anima,1,DROP
+animiali,1,DROP
+antropometria,1,DROP
+apollo 17,1,DROP
+appetito,1,DROP
+aquaridi,1,DROP
+archeoastronomia,1,astronomia
+archeologia industriale,1,archeologia
+architettura megalitica,1,arte
+armi,1,armamenti
+arte rupestre,1,arte
+artemis III,1,DROP
+artide,1,DROP
+aspirina,1,DROP
+astrociti,1,DROP
+astrologia,1,DROP
+atmo,1,DROP
+aurora,1,DROP
+autoconsapevolezza,1,DROP
+autolesionismo,1,DROP
+automazione,1,DROP
+aviaria,1,DROP
+avionica,1,DROP
+avvelenamenti,1,DROP
+aztechi,1,DROP
+balbuzie,1,DROP
+balene grigie,1,cetacei
+bali,1,DROP
+bam,1,DROP
+banche biologiche,1,biologia
+basse frequenze,1,DROP
+bevande,1,DROP
+bio-accumulo,1,DROP
+bioedilizia,1,DROP
+biofilm,1,cinema
+biofluorescenza,1,DROP
+biologia umana,1,biologia
+biomassa,1,DROP
+biopsia,1,DROP
+biopsia liquida,1,DROP
+biostatistica,1,statistica
+borneo,1,DROP
+boscimani,1,DROP
+brca,1,DROP
+broncopneumopatia cronica ostruttiva,1,DROP
+bruno latour,1,DROP
+bruxismo,1,DROP
+bufonidi,1,DROP
+bullismo,1,DROP
+caffeina,1,DROP
+calendario,1,DROP
+cannabinolo,1,DROP
+canto,1,musica
+caos,1,DROP
+capinere,1,DROP
+car t,1,DROP
+carbonchio,1,DROP
+caregiver,1,DROP
+carsismo,1,DROP
+caso enichem,1,DROP
+caso nuvoli,1,DROP
+catalisi,1,DROP
+cebi,1,DROP
+cementificazione,1,DROP
+chatgpt,1,intelligenza artificiale
+chiapas,1,DROP
+chiesa e scienza,1,DROP
+cianuro di vinile,1,DROP
+cibi transgenici,1,ogm
+cinghiali,1,DROP
+città del messico,1,DROP
+climatestrike,1,DROP
+climatologia - clima,1,crisi climatica
+clitoride,1,DROP
+co2,1,crisi climatica
+colite ulcerosa,1,DROP
+colon,1,DROP
+comuni,1,DROP
+comunicazione scientifica,1,DROP
+conferme sperimentali,1,DROP
+conquista della luna,1,luna
+consumo di suolo,1,DROP
+cop 26,1,DROP
+cordone ombelicale,1,DROP
+correre,1,DROP
+corsa allo spazio,1,DROP
+costa d'avorio,1,DROP
+covax,1,DROP
+criogenizzazione,1,DROP
+crisi economica,1,economia
+croazia,1,DROP
+crohn,1,malattie autoimmuni
+cromo,1,DROP
+cucina,1,DROP
+curie,1,DROP
+danimarca,1,DROP
+dating,1,DROP
+ddt,1,DROP
+de-estinzione,1,specie a rischio
+deep learning,1,intelligenza artificiale
+delta,1,DROP
+design,1,DROP
+diagnosi prenatale,1,diagnostica
+diatomee,1,DROP
+dieta mediterranea,1,mediterraneo
+diritto internazionale,1,DROP
+diseguaglianze,1,DROP
+disforia di genere,1,DROP
+dissenteria,1,DROP
+dolina,1,DROP
+dolly,1,DROP
+dolmen,1,DROP
+dolomiti,1,DROP
+drago di komodo,1,DROP
+e-learning,1,DROP
+ecig,1,DROP
+ecografie,1,DROP
+ecologia urbana,1,ecologia
+ecologismo,1,ecologia
+ecstasy,1,DROP
+eczema,1,DROP
+edema polmonare,1,DROP
+edutainment,1,DROP
+eiaculazione precoce,1,DROP
+el nino,1,DROP
+elettricità,1,DROP
+elio,1,DROP
+emangioma infantile,1,DROP
+encefalopatia di wernicke,1,DROP
+encefalopatie spongiformi,1,DROP
+enologia,1,DROP
+ergastolo,1,DROP
+esopia,1,DROP
+esopianeta,1,esopianeti
+eta' del bronzo,1,DROP
+etna,1,DROP
+etnografia,1,DROP
+euclid,1,DROP
+eugenetica,1,genetica
+european contest for young scientists,1,DROP
+eusocialità,1,social network
+eutrofizzazione,1,DROP
+eventi astronomici 2023,1,mostre ed eventi
+eventi astronomici 2024,1,mostre ed eventi
+evoluz,1,DROP
+expo 2015,1,DROP
+fagi,1,DROP
+famelab,1,DROP
+farmaci orfani,1,farmaci
+farmaco,1,farmaci
+febbre gialla,1,DROP
+festival internazionale di roma,1,mostre ed eventi
+fibre,1,DROP
+fibrillazione atriale,1,DROP
+fibrosi cisitca,1,DROP
+filologia,1,DROP
+firb,1,DROP
+fisic,1,fisica
+fisica delle,1,fisica
+fisica delle alte energie,1,fisica
+fisica esotica,1,fisica
+fisica quantist,1,fisica
+flebologia,1,DROP
+flora batterica,1,batteri
+flora tropicale,1,DROP
+fnomceo,1,DROP
+fobia,1,DROP
+fondazione armenise-harvard,1,DROP
+fonti non rinnovabili,1,energie rinnovabili
+foresta,1,foreste
+formica,1,insetti
+forum delle ong,1,DROP
+fosforo,1,DROP
+fosforo bianco,1,DROP
+fossile,1,fossili
+franco rasetti,1,DROP
+freedom house,1,DROP
+frontiere della scienza,1,DROP
+fulminato di mercurio,1,pianeti
+fusione calda,1,fusione nucleare
+fusione inversa,1,fusione nucleare
+g8,1,DROP
+g8 a genova,1,DROP
+gagarin,1,DROP
+galles,1,DROP
+gas,1,energia
+gas ser,1,DROP
+genetetica,1,DROP
+genomica murina,1,genetica
+geodesia,1,DROP
+georgia,1,DROP
+gerontologia,1,DROP
+ghana,1,DROP
+ghb,1,DROP
+ghiandaie della florida,1,DROP
+giacomo leopardi,1,DROP
+giornalismo scientifico,1,comunicazione della scienza
+giornata della ricerca,1,DROP
+global green challenge,1,DROP
+glottologia,1,DROP
+gondwana,1,DROP
+grande muraglia,1,DROP
+grandi laghi,1,acqua
+greta thunberg,1,DROP
+grid,1,DROP
+grünberg e fert,1,DROP
+guatemala,1,DROP
+gufi,1,DROP
+guida autonoma,1,DROP
+guinea,1,DROP
+hacking,1,DROP
+hans magnus enzensberger,1,DROP
+hantavirus,1,DROP
+hapmap project,1,DROP
+heisenberg e bohr,1,DROP
+hi,1,DROP
+homo luzonensis,1,paleoantropologia
+horizon 2020,1,DROP
+ibridazioni pericolose,1,DROP
+idrosadenite suppurativa,1,DROP
+ignizione,1,DROP
+iliade,1,DROP
+illustrazioni,1,DROP
+imitazione,1,DROP
+immunosorveglianza,1,privacy
+in rete,1,DROP
+incenso,1,DROP
+inclusività,1,DROP
+incontinentia pigmenti,1,DROP
+incontinenza,1,DROP
+indagine miur,1,DROP
+indagini comparative,1,DROP
+indios yanomami,1,DROP
+indonesia,1,DROP
+infibulazione,1,DROP
+influe,1,DROP
+influenza visrus,1,influenza
+infm-cnr,1,politica della ricerca
+informatica quantistica,1,informatica
+informazione medica,1,DROP
+infrasuoni,1,musica
+interferometri,1,DROP
+internet2,1,internet
+invezioni,1,DROP
+iodio,1,DROP
+ionosfera,1,DROP
+ipertensione endocranica,1,malattie cardiovascolari
+ipnagogia,1,DROP
+ipnosi,1,DROP
+irlanda,1,DROP
+ischia,1,DROP
+isotopo,1,DROP
+istru,1,DROP
+italia-cuba,1,DROP
+italiani,1,DROP
+ittiologia,1,pesci
+ix settimana della scienza,1,DROP
+j,1,DROP
+james watson,1,DROP
+john glenn,1,DROP
+kenya,1,DROP
+kilonova,1,DROP
+l'aquila,1,DROP
+l'eredita' di un secolo - ecologia,1,ecologia
+l'eredita' di un secolo - economia,1,economia
+l'eredita' di un secolo - storia,1,DROP
+l'eredità di un secolo,1,DROP
+la crisi del cnr,1,politica della ricerca
+laboratori italiani,1,DROP
+laboratorio,1,DROP
+lago tanganika,1,DROP
+lampedusa,1,DROP
+le strade del tempo,1,DROP
+legge fini-giovanardi,1,DROP
+legge sui trapianti,1,trapianti
+leggende,1,DROP
+leggere,1,DROP
+leishmaniosi,1,DROP
+leoni marini,1,mammiferi
+leonidi,1,mammiferi
+lepidotteri,1,DROP
+lesioni post traumatiche,1,DROP
+lester r. brown,1,DROP
+letteratura,1,arte
+lgbtq+,1,studi di genere
+libano,1,DROP
+liberia,1,DROP
+libro bianco,1,libri
+libro recensione,1,libri
+linguisti,1,linguaggio
+liposuzione,1,DROP
+lise meitner,1,DROP
+loch ness,1,DROP
+logistica,1,DROP
+lombardia,1,DROP
+loop conjecture,1,DROP
+los alamos,1,DROP
+luci,1,DROP
+lucio bianco,1,DROP
+lunablu,1,DROP
+lupus,1,malattie autoimmuni
+macchie solari,1,DROP
+macchine molecolari,1,chimica
+magnetite,1,DROP
+maiale,1,DROP
+maker faire,1,DROP
+mal di testa,1,DROP
+malattie neonatali,1,pediatria
+malta,1,DROP
+mammut,1,DROP
+mangiare,1,DROP
+mano prensile,1,DROP
+mar morto,1,DROP
+marche,1,DROP
+mari caraibici,1,DROP
+marina usa,1,oceani
+mars odyssey,1,marte
+marsupiali,1,DROP
+masch,1,DROP
+materia soffice,1,DROP
+mauritania,1,DROP
+meccanismi cellulari,1,smartphone
+medaglia dirac,1,DROP
+medicina del lavoro,1,lavoro
+medicina digit,1,DROP
+medicina rigeneerativa,1,DROP
+medicina sociale,1,social network
+medicina spaziale,1,aerospazio
+metadone,1,DROP
+metaverso,1,realtà virtuale
+meteo spaziale,1,aerospazio
+micologia,1,DROP
+micro-rna,1,genetica
+micronutrienti,1,DROP
+microonde,1,DROP
+microprocessori,1,DROP
+mieloma multiplo,1,DROP
+millennium bug,1,DROP
+mindfulness,1,DROP
+miocardite,1,DROP
+mirmecologia,1,DROP
+missioni,1,missioni spaziali
+molecular farming,1,DROP
+mononucleosi,1,DROP
+monopoli,1,DROP
+monossido di carbonio,1,DROP
+morbo di chagas,1,DROP
+morte cellulare,1,DROP
+morte in culla,1,DROP
+morti in carcere,1,DROP
+morti sulle strade,1,DROP
+moscerino,1,DROP
+motori,1,DROP
+motori elettrici,1,DROP
+music,1,DROP
+musical,1,musica
+nanocomputer,1,informatica
+nanogeneratori,1,DROP
+nanomisure,1,DROP
+nanote,1,DROP
+naso,1,DROP
+natotecnologie,1,DROP
+natur,1,DROP
+nature materials,1,DROP
+nausea,1,DROP
+nebulose,1,DROP
+nejm,1,DROP
+neonicotinoidi,1,DROP
+nettuno,1,pianeti
+neuro,1,neuroscienze
+neuroanatomia,1,neuroscienze
+neurodeg,1,neuroscienze
+neuroetica,1,neuroscienze
+neuromodulazione,1,neuroscienze
+new horizons,1,DROP
+newsgroup,1,DROP
+nicotina,1,fumo
+nikola tesla,1,malattie neurodegenerative
+nilo,1,DROP
+no-tobacco day 2010,1,DROP
+nocaina,1,DROP
+nomenclatore tariffario,1,DROP
+nomofobia,1,studi di genere
+norvegia,1,DROP
+notte dei ricercatori,1,politica della ricerca
+nuove discipline,1,DROP
+nuove malattie,1,DROP
+nuove spec,1,DROP
+nuovi processi,1,DROP
+nuovi software,1,informatica
+nuovo farmaco,1,farmaci
+nut,1,DROP
+nutri,1,DROP
+obes,1,DROP
+obesi,1,DROP
+obesit,1,obesità
+ocean observatories initiative,1,DROP
+ocse-iai,1,DROP
+ogs,1,DROP
+oleodotto ocp,1,DROP
+olimpiadi dell’informatica,1,informatica
+omofobia,1,studi di genere
+ondate di calore,1,DROP
+onde di alfven,1,DROP
+onde radio,1,media
+onorificenze,1,DROP
+opinioni dal mit,1,DROP
+orbita geostazionaria,1,DROP
+organismi pluricellulari,1,smartphone
+orion,1,DROP
+ornitorinco,1,DROP
+oro,1,DROP
+orphanet,1,DROP
+ortodonzia,1,DROP
+osiris-rex,1,DROP
+osservatorio di roma,1,DROP
+osservatorio europeo,1,DROP
+osservatorio scienza e società,1,DROP
+osteocalcina,1,DROP
+osteopatia,1,DROP
+ottica non lineare,1,ottica
+paesi arabi,1,DROP
+paleolitico,1,DROP
+paleontropologia,1,DROP
+paludi,1,DROP
+pan,1,DROP
+paranormale,1,DROP
+parchi scientifici,1,DROP
+parco eolico,1,energie rinnovabili
+parigi,1,DROP
+parla silvio garattini,1,DROP
+particelle elettroniche,1,fisica delle particelle
+patologie cardiovascolari,1,malattie cardiovascolari
+pazien,1,DROP
+pecore,1,DROP
+pedagogia,1,DROP
+pentium iii,1,DROP
+perovskite,1,DROP
+perugia,1,DROP
+peste,1,DROP
+pet - therapy,1,DROP
+pet food,1,DROP
+philip morris,1,DROP
+phoenix,1,DROP
+physical review letters,1,DROP
+pi day,1,DROP
+pi greco,1,DROP
+pianeta X,1,pianeti
+pirelli international award,1,DROP
+piscoanalisi,1,DROP
+plasmasfera,1,DROP
+plutonio,1,energia nucleare
+pneumococchi,1,DROP
+pneumologia,1,DROP
+poliedri,1,DROP
+polimorfismi,1,DROP
+polinesia,1,DROP
+porno,1,DROP
+posta elettronica,1,elettronica
+praga 2000,1,DROP
+pre-print,1,DROP
+prematuri,1,DROP
+pressione arteriosa,1,DROP
+primate,1,primati
+probiotici,1,DROP
+processo di pretoria,1,DROP
+progetti internazionali,1,DROP
+programmi italiani,1,DROP
+pronto soccorso,1,mammiferi
+proposta,1,DROP
+prostituzione,1,DROP
+protisti,1,DROP
+protocollo onu,1,geopolitica
+protostoria,1,DROP
+prove geologiche,1,geologia
+pseudomonas aeruginosa,1,DROP
+pseudoscienze,1,disinformazione
+psicofisiologia,1,DROP
+psicopedagogia,1,DROP
+pubertà precoce,1,DROP
+quadrantidi,1,DROP
+quadriplegia,1,DROP
+quark,1,fisica delle particelle
+quasi-particelle,1,fisica delle particelle
+qubit,1,computer quantistici
+questione di fede,1,DROP
+quoziente intellettivo,1,DROP
+rabbia,1,DROP
+rachitismo,1,DROP
+radio trasmissioni,1,media
+radiotelescopi,1,telescopi
+raggi  cosmici,1,fisica delle particelle
+raggi gamma,1,DROP
+rapporto censis/ucsi,1,DROP
+rapporto cnr,1,politica della ricerca
+rapporto cnr 2001,1,politica della ricerca
+rapporto demografico,1,DROP
+rapporto eurispes,1,DROP
+rapporto observa,1,DROP
+rapporto onu,1,geopolitica
+rapporto unfpa,1,DROP
+realtà aumentata,1,realtà virtuale
+reazioni avverse,1,chimica
+reazioni chirali,1,chimica
+record,1,DROP
+regolite,1,DROP
+ren21,1,DROP
+residential schools,1,DROP
+residuati bellici,1,DROP
+resis,1,DROP
+retina,1,DROP
+rfid,1,DROP
+rho cassiopeia,1,DROP
+ribosomi,1,DROP
+ricerca it,1,DROP
+ricerca traslazionale,1,DROP
+ricercatori,1,politica della ricerca
+riconversione industriale,1,economia
+ricostruzioni storiche,1,DROP
+riemann,1,DROP
+rigoberta menciu',1,DROP
+riscalda,1,DROP
+riscoperte,1,DROP
+ritardo mentale,1,DROP
+riviste mediche,1,DROP
+rivotril,1,DROP
+roboti,1,robotica
+rosett,1,DROP
+ruanda,1,DROP
+running,1,DROP
+s,1,DROP
+salut,1,DROP
+salute digitale,1,DROP
+salute on line,1,DROP
+san pietroburgo,1,DROP
+sanremo,1,DROP
+sapienza università di roma,1,università
+sarcopenia,1,DROP
+satellite,1,satelliti
+scienza computazionale,1,DROP
+scienza e media,1,media
+scienza in pubblico,1,DROP
+scienza on-line,1,DROP
+scienze di frontiera,1,DROP
+scienze motorie,1,DROP
+scienze umanistiche,1,DROP
+scimmia,1,primati
+scistosomiasi,1,DROP
+scompenso cardiaco,1,DROP
+scoperte 2017,1,DROP
+seconda guerra mondiale,1,geopolitica
+semiconduttori magnetici,1,elettronica
+serengeti,1,DROP
+serie,1,DROP
+servizi,1,DROP
+settimana della scienza,1,DROP
+sezione aurea,1,DROP
+sfide informatiche,1,informatica
+siberia,1,DROP
+sindrome de lange,1,DROP
+sindrome del golfo,1,DROP
+sindrome di marfan,1,DROP
+sindrome di rett,1,DROP
+sindrome di sjorgen,1,DROP
+sindrome di sly,1,DROP
+sindrome lewy body,1,DROP
+sinestesia,1,DROP
+sistematica,1,DROP
+sistemi di difesa,1,DROP
+sistemi di sicurezza,1,DROP
+sistemi operativi,1,DROP
+sistemi ordinati,1,DROP
+slider,1,DROP
+slow food,1,DROP
+snto,1,DROP
+soci,1,DROP
+social forum,1,social network
+socialità,1,social network
+sognare,1,DROP
+sogni,1,DROP
+soho,1,DROP
+solare termico,1,energie rinnovabili
+solvay,1,DROP
+sonar,1,DROP
+space,1,DROP
+space shuttle,1,DROP
+spamming,1,DROP
+speleologia,1,DROP
+sperma,1,DROP
+spoil system,1,DROP
+sri lanka,1,DROP
+star trek,1,DROP
+stomaco,1,DROP
+stratosfera,1,DROP
+sumeri,1,DROP
+suriname,1,DROP
+talassoterapia,1,DROP
+tamoxifen,1,DROP
+tamponi,1,DROP
+taranto,1,DROP
+tecnologie verdi,1,DROP
+telematica,1,DROP
+teleme,1,DROP
+tempesta solare,1,meteorologia
+tempo libero,1,DROP
+terapie intensive,1,DROP
+termoacustica,1,DROP
+termometria,1,DROP
+termoregolazione,1,DROP
+terre rare,1,DROP
+test rapidi,1,DROP
+tinder,1,DROP
+tirannosauro,1,DROP
+tiroide,1,DROP
+tirreno,1,DROP
+tonno rosso,1,DROP
+torino,1,DROP
+tracker,1,DROP
+transizione ecologica,1,ecologia
+traspor,1,DROP
+triennale di milano,1,DROP
+trieste science prize,1,DROP
+tumore ai testicoli,1,oncologia
+tumori benigni,1,oncologia
+tumori infantili,1,oncologia
+tunguska,1,DROP
+turismo naturalistico,1,DROP
+turismo spa,1,DROP
+uccel,1,DROP
+ulcera gastrica,1,DROP
+ultrasuoni,1,musica
+urano,1,pianeti
+usa,1,DROP
+vaticano,1,DROP
+vegetazione,1,DROP
+veleno,1,DROP
+veronesi,1,DROP
+viaggio nel tempo,1,DROP
+viagra femminile,1,studi di genere
+vichinghi,1,DROP
+vita intrauterina,1,DROP
+vita nello spazio,1,DROP
+vitamina D,1,alimentazione
+vitamina b12,1,alimentazione
+volo spaziale,1,aerospazio
+w3c,1,DROP
+world economic forum,1,economia
+world water day,1,DROP
+wto,1,DROP
+xenobot,1,DROP
+xml,1,DROP
+yemen,1,DROP
+yogurt,1,DROP
+zoogenetica,1,genetica

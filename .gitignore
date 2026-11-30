@@ -3,6 +3,7 @@
 *.sqlite
 *.sqlite3
 .env
+*.bak*
 
 # Ignora l'ambiente virtuale Python
 venv/
