@@ -250,7 +250,7 @@ emozioni,39,psicologia
 metabolismo,39,biochimica
 onde gravitazionali,39,onde gravitazionali
 paesi in via di sviluppo,39,geopolitica
-pandemia,39,covid-19
+pandemia,39,epidemiologia
 scoperte,39,DROP
 unione europea,39,geopolitica
 adolescenti,38,pediatria
@@ -325,7 +325,7 @@ caffè,30,alimentazione
 energie rinnovabili,30,energie rinnovabili
 guerra,30,geopolitica
 igiene,30,prevenzione
-medicina digitale,30,DROP
+medicina digitale,30,diagnostica
 pesca,30,oceani
 sicurezza alimentare,30,alimentazione
 sondaggi,30,DROP
@@ -462,7 +462,7 @@ malattie del sangue,19,DROP
 mascherine,19,covid-19
 nanoparticelle,19,nanotecnologie
 ospedali,19,sanità
-pandemie,19,covid-19
+pandemie,19,epidemiologia
 rapporti,19,DROP
 scimpanzé,19,primati
 sicurezza informatica,19,sicurezza informatica
@@ -471,7 +471,7 @@ comunicazione animale,18,etologia
 eclissi lunare,18,luna
 fonti rinnovabili,18,energie rinnovabili
 hiv,18,hiv e aids
-infn,18,politica della ricerca
+infn,18,fisica delle particelle
 medicina di genere,18,studi di genere
 microchip,18,elettronica
 migrazioni,18,geopolitica
@@ -503,7 +503,7 @@ malattie autoimmuni,17,malattie autoimmuni
 materia,17,fisica
 modello standard,17,fisica delle particelle
 mummie,17,archeologia
-nanotubi di carbonio,17,DROP
+nanotubi di carbonio,17,nanotecnologie
 plutone,17,pianeti
 popolazioni,17,DROP
 radioattività,17,radiazioni
@@ -547,7 +547,7 @@ accesso ai farmaci,15,farmaci
 alcolismo,15,dipendenze
 attività fisica,15,sport
 beni culturali,15,arte
-biologia vegetale,15,biologia
+biologia vegetale,15,botanica
 chemioterapia,15,oncologia
 cioccolato,15,alimentazione
 deforestazione,15,foreste
@@ -640,7 +640,7 @@ ragni,13,zoologia
 riabilitazione,13,DROP
 ricerca europea,13,politica della ricerca
 ritmi circadiani,13,sonno
-scienze della terra,13,terra
+scienze della terra,13,geologia
 spillover,13,malattie infettive
 startup,13,economia
 teletrasporto,13,fisica quantistica
@@ -650,7 +650,7 @@ vita artificiale,13,biologia
 vitamine,13,alimentazione
 bioinformatica,12,informatica
 biomeccanica,12,DROP
-carceri,12,bioetica
+carceri,12,diritti umani
 colesterolo,12,malattie cardiovascolari
 commissione baleniera,12,cetacei
 disastri,12,disastri ambientali
@@ -709,7 +709,7 @@ morbillo,11,malattie infettive
 mortalità infantile,11,pediatria
 neuropsicologia,11,neuroscienze
 open data,11,DROP
-paleozoologia,11,zoologia
+paleozoologia,11,paleontologia
 politica internazionale,11,geopolitica
 raccolta differenziata,11,rifiuti
 recettori sensoriali,11,DROP
@@ -733,7 +733,7 @@ agricoltura biologica,10,agricoltura
 antiossidanti,10,alimentazione
 archeoantropologia,10,antropologia
 arte primitiva,10,arte
-artico,10,antartide
+artico,10,crisi climatica
 astrobiologia,10,vita extraterrestre
 biologia della conservazione,10,biologia
 colera,10,malattie infettive
@@ -755,7 +755,7 @@ iraq,10,geopolitica
 mari,10,oceani
 medio oriente,10,geopolitica
 modelli matematici,10,matematica
-nanoscienze,10,DROP
+nanoscienze,10,nanotecnologie
 oceano,10,oceani
 percezione del rischio,10,psicologia
 processi cognitivi,10,neuroscienze
@@ -1186,12 +1186,12 @@ anidride carbonica,4,crisi climatica
 anno polare internazionale,4,DROP
 antropocene,4,crisi climatica
 arresto cardiaco,4,malattie cardiovascolari
-articoli scientifici,4,antartide
+articoli scientifici,4,editoria scientifica
 asia,4,DROP
 aviazione,4,aerospazio
 avorio,4,specie a rischio
 balcani,4,DROP
-batterie al litio,4,batteri
+batterie al litio,4,energia
 bioluminescenza,4,DROP
 biometria,4,DROP
 bonifiche,4,DROP
@@ -1214,7 +1214,7 @@ energia eolica,4,energie rinnovabili
 epidemia,4,malattie infettive
 epidemie animali,4,malattie infettive
 esperimento borexino,4,fisica delle particelle
-esportazioni,4,sport
+esportazioni,4,economia
 farfalle monarca,4,insetti
 farmaci contraffatti,4,farmaci
 finanziamenti,4,politica della ricerca
@@ -1228,7 +1228,7 @@ galapagos,4,evoluzione
 genitori,4,DROP
 geochimica,4,chimica
 ginnastica,4,DROP
-giorno della memoria,4,memoria
+giorno della memoria,4,diritti umani
 giovani scienziati,4,DROP
 globuli rossi,4,DROP
 guerra all'iraq,4,geopolitica
@@ -1267,7 +1267,7 @@ miele,4,alimentazione
 milano,4,DROP
 narcolessia,4,DROP
 nespoli,4,astronauti
-neuroblastoma,4,neuroscienze
+neuroblastoma,4,oncologia
 neuroni specchio,4,neuroscienze
 nobel 2017,4,premi nobel
 nuovi dispositivi,4,DROP
@@ -1281,8 +1281,8 @@ perdere peso,4,DROP
 pfas,4,inquinamento
 planetario,4,astronomia
 podcast,4,DROP
-poli,4,antartide
-polo nord,4,antartide
+poli,4,crisi climatica
+polo nord,4,crisi climatica
 previsioni,4,DROP
 prioni,4,malattie neurodegenerative
 probabilità,4,statistica
@@ -1290,7 +1290,7 @@ proposte,4,DROP
 psichedelia,4,dipendenze
 psicobiologia,4,biologia
 psicolinguistica,4,linguaggio
-psicologia sociale,4,social network
+psicologia sociale,4,psicologia
 punta perotti,4,DROP
 quantistica,4,fisica quantistica
 quasar,4,galassie
@@ -1337,7 +1337,7 @@ acidificazione degli oceani,3,oceani
 adhd,3,DROP
 agopuntura,3,DROP
 analisi statistica,3,statistica
-anemia mediterranea,3,mediterraneo
+anemia mediterranea,3,malattie rare
 anticorpi monoclonali,3,DROP
 antrace,3,DROP
 archeobiologia,3,biologia
@@ -1370,7 +1370,7 @@ colloidi,3,DROP
 conquista dello spazio,3,DROP
 consultori,3,DROP
 corea del sud,3,DROP
-creazionismo,3,chimica
+creazionismo,3,evoluzione
 cristallografia,3,DROP
 deriva dei continenti,3,DROP
 detriti spaziali,3,DROP
@@ -1406,7 +1406,7 @@ giovani,3,DROP
 glaucoma,3,DROP
 glutine,3,DROP
 grandi progetti,3,DROP
-guerre stellari,3,stelle
+guerre stellari,3,DROP
 ibm,3,DROP
 igiene domestica,3,prevenzione
 impollinatori,3,DROP
@@ -1459,7 +1459,7 @@ orso,3,mammiferi
 paleogenetica,3,genetica
 pappagalli,3,DROP
 parodontite,3,DROP
-particolato,3,antartide
+particolato,3,inquinamento
 parto,3,gravidanza
 paure,3,DROP
 plasma,3,DROP
@@ -1584,20 +1584,20 @@ entropia,2,DROP
 eroina,2,DROP
 errori medici,2,DROP
 eurobarometro,2,DROP
-eventi astronomici 2025,2,mostre ed eventi
+eventi astronomici 2025,2,astronomia
 exomars,2,DROP
 farmaci e bambini,2,pediatria
 farmaci negati,2,farmaci
-fast radio burst,2,media
+fast radio burst,2,astrofisica
 ferrara,2,DROP
 firenze,2,DROP
 fisica matematica,2,fisica
-fitosanitari,2,sanità
+fitosanitari,2,agricoltura
 frattali,2,DROP
 frutta secca,2,DROP
 gadgets,2,DROP
-gastronomia,2,astronomia
-gastronomia molecolare,2,astronomia
+gastronomia,2,alimentazione
+gastronomia molecolare,2,alimentazione
 geminidi,2,DROP
 gender gap,2,donne e scienza
 gene,2,genetica
@@ -1644,7 +1644,7 @@ limiti di velocità,2,DROP
 lista rossa,2,DROP
 magnetismo,2,DROP
 majorana,2,DROP
-malattia del sonno,2,sonno
+malattia del sonno,2,malattie infettive
 malattie infiammatorie croniche intestinali,2,DROP
 malattie psichiatriche,2,salute mentale
 mar nero,2,DROP
@@ -1839,7 +1839,7 @@ basse frequenze,1,DROP
 bevande,1,DROP
 bio-accumulo,1,DROP
 bioedilizia,1,DROP
-biofilm,1,cinema
+biofilm,1,microbiologia
 biofluorescenza,1,DROP
 biologia umana,1,biologia
 biomassa,1,DROP
@@ -1909,7 +1909,7 @@ delta,1,DROP
 design,1,DROP
 diagnosi prenatale,1,diagnostica
 diatomee,1,DROP
-dieta mediterranea,1,mediterraneo
+dieta mediterranea,1,alimentazione
 diritto internazionale,1,DROP
 diseguaglianze,1,DROP
 disforia di genere,1,DROP
@@ -1945,10 +1945,10 @@ etnografia,1,DROP
 euclid,1,DROP
 eugenetica,1,genetica
 european contest for young scientists,1,DROP
-eusocialità,1,social network
+eusocialità,1,etologia
 eutrofizzazione,1,DROP
-eventi astronomici 2023,1,mostre ed eventi
-eventi astronomici 2024,1,mostre ed eventi
+eventi astronomici 2023,1,astronomia
+eventi astronomici 2024,1,astronomia
 evoluz,1,DROP
 expo 2015,1,DROP
 fagi,1,DROP
@@ -1973,7 +1973,7 @@ flora tropicale,1,DROP
 fnomceo,1,DROP
 fobia,1,DROP
 fondazione armenise-harvard,1,DROP
-fonti non rinnovabili,1,energie rinnovabili
+fonti non rinnovabili,1,energia
 foresta,1,foreste
 formica,1,insetti
 forum delle ong,1,DROP
@@ -1983,7 +1983,7 @@ fossile,1,fossili
 franco rasetti,1,DROP
 freedom house,1,DROP
 frontiere della scienza,1,DROP
-fulminato di mercurio,1,pianeti
+fulminato di mercurio,1,chimica
 fusione calda,1,fusione nucleare
 fusione inversa,1,fusione nucleare
 g8,1,DROP
@@ -2029,7 +2029,7 @@ ignizione,1,DROP
 iliade,1,DROP
 illustrazioni,1,DROP
 imitazione,1,DROP
-immunosorveglianza,1,privacy
+immunosorveglianza,1,sistema immunitario
 in rete,1,DROP
 incenso,1,DROP
 inclusività,1,DROP
@@ -2045,7 +2045,7 @@ influenza visrus,1,influenza
 infm-cnr,1,politica della ricerca
 informatica quantistica,1,informatica
 informazione medica,1,DROP
-infrasuoni,1,musica
+infrasuoni,1,fisica
 interferometri,1,DROP
 internet2,1,internet
 invezioni,1,DROP
@@ -2084,7 +2084,7 @@ leggende,1,DROP
 leggere,1,DROP
 leishmaniosi,1,DROP
 leoni marini,1,mammiferi
-leonidi,1,mammiferi
+leonidi,1,astronomia
 lepidotteri,1,DROP
 lesioni post traumatiche,1,DROP
 lester r. brown,1,DROP
@@ -2092,7 +2092,7 @@ letteratura,1,arte
 lgbtq+,1,studi di genere
 libano,1,DROP
 liberia,1,DROP
-libro bianco,1,libri
+libro bianco,1,DROP
 libro recensione,1,libri
 linguisti,1,linguaggio
 liposuzione,1,DROP
@@ -2120,18 +2120,18 @@ mano prensile,1,DROP
 mar morto,1,DROP
 marche,1,DROP
 mari caraibici,1,DROP
-marina usa,1,oceani
+marina usa,1,armamenti
 mars odyssey,1,marte
 marsupiali,1,DROP
 masch,1,DROP
 materia soffice,1,DROP
 mauritania,1,DROP
-meccanismi cellulari,1,smartphone
+meccanismi cellulari,1,biologia
 medaglia dirac,1,DROP
 medicina del lavoro,1,lavoro
 medicina digit,1,DROP
 medicina rigeneerativa,1,DROP
-medicina sociale,1,social network
+medicina sociale,1,sanità
 medicina spaziale,1,aerospazio
 metadone,1,DROP
 metaverso,1,realtà virtuale
@@ -2182,12 +2182,12 @@ neuromodulazione,1,neuroscienze
 new horizons,1,DROP
 newsgroup,1,DROP
 nicotina,1,fumo
-nikola tesla,1,malattie neurodegenerative
+nikola tesla,1,DROP
 nilo,1,DROP
 no-tobacco day 2010,1,DROP
 nocaina,1,DROP
 nomenclatore tariffario,1,DROP
-nomofobia,1,studi di genere
+nomofobia,1,smartphone
 norvegia,1,DROP
 notte dei ricercatori,1,politica della ricerca
 nuove discipline,1,DROP
@@ -2209,11 +2209,11 @@ olimpiadi dell’informatica,1,informatica
 omofobia,1,studi di genere
 ondate di calore,1,DROP
 onde di alfven,1,DROP
-onde radio,1,media
+onde radio,1,radiazioni
 onorificenze,1,DROP
 opinioni dal mit,1,DROP
 orbita geostazionaria,1,DROP
-organismi pluricellulari,1,smartphone
+organismi pluricellulari,1,biologia
 orion,1,DROP
 ornitorinco,1,DROP
 oro,1,DROP
@@ -2263,7 +2263,7 @@ poliedri,1,DROP
 polimorfismi,1,DROP
 polinesia,1,DROP
 porno,1,DROP
-posta elettronica,1,elettronica
+posta elettronica,1,internet
 praga 2000,1,DROP
 pre-print,1,DROP
 prematuri,1,DROP
@@ -2273,7 +2273,7 @@ probiotici,1,DROP
 processo di pretoria,1,DROP
 progetti internazionali,1,DROP
 programmi italiani,1,DROP
-pronto soccorso,1,mammiferi
+pronto soccorso,1,sanità
 proposta,1,DROP
 prostituzione,1,DROP
 protisti,1,DROP
@@ -2307,7 +2307,7 @@ rapporto observa,1,DROP
 rapporto onu,1,geopolitica
 rapporto unfpa,1,DROP
 realtà aumentata,1,realtà virtuale
-reazioni avverse,1,chimica
+reazioni avverse,1,farmaci
 reazioni chirali,1,chimica
 record,1,DROP
 regolite,1,DROP
@@ -2381,8 +2381,8 @@ slider,1,DROP
 slow food,1,DROP
 snto,1,DROP
 soci,1,DROP
-social forum,1,social network
-socialità,1,social network
+social forum,1,geopolitica
+socialità,1,comportamento
 sognare,1,DROP
 sogni,1,DROP
 soho,1,DROP
@@ -2408,7 +2408,7 @@ taranto,1,DROP
 tecnologie verdi,1,DROP
 telematica,1,DROP
 teleme,1,DROP
-tempesta solare,1,meteorologia
+tempesta solare,1,sole
 tempo libero,1,DROP
 terapie intensive,1,DROP
 termoacustica,1,DROP
@@ -2435,7 +2435,7 @@ turismo naturalistico,1,DROP
 turismo spa,1,DROP
 uccel,1,DROP
 ulcera gastrica,1,DROP
-ultrasuoni,1,musica
+ultrasuoni,1,fisica
 urano,1,pianeti
 usa,1,DROP
 vaticano,1,DROP
@@ -2443,7 +2443,7 @@ vegetazione,1,DROP
 veleno,1,DROP
 veronesi,1,DROP
 viaggio nel tempo,1,DROP
-viagra femminile,1,studi di genere
+viagra femminile,1,sessualità
 vichinghi,1,DROP
 vita intrauterina,1,DROP
 vita nello spazio,1,DROP
