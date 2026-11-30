@@ -4,7 +4,9 @@
 *.sqlite3
 .env
 *.bak*
+sanity_tags_backup.json
 
 # Ignora l'ambiente virtuale Python
 venv/
 __pycache__/
+sanity_asset_cache.json

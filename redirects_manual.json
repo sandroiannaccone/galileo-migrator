@@ -1,0 +1,65 @@
+[
+  {
+    "wp_id": 132078,
+    "from": "/proteine-impossibili-nobel-arnold-pievani/",
+    "to": "/proteine-impossibili-la-sfida-della-nobel-arnold-raccontata-da-pievani/",
+    "status": 301,
+    "wp_slug": "proteine-impossibili-nobel-arnold-pievani",
+    "sanity_slug": "proteine-impossibili-la-sfida-della-nobel-arnold-raccontata-da-pievani",
+    "title": "Proteine impossibili, la sfida della Nobel Arnold raccontata da Pievani"
+  },
+  {
+    "wp_id": 132746,
+    "from": "/scienza-chiara-scienza-oscura-libro-pacchioni/",
+    "to": "/i-pericoli-della-scienza-oscura-guidata-dal-profitto-e-sempre-meno-accessibile/",
+    "status": 301,
+    "wp_slug": "scienza-chiara-scienza-oscura-libro-pacchioni",
+    "sanity_slug": "i-pericoli-della-scienza-oscura-guidata-dal-profitto-e-sempre-meno-accessibile",
+    "title": "I pericoli della scienza oscura, guidata dal profitto e sempre meno accessibile"
+  },
+  {
+    "wp_id": 133031,
+    "from": "/a-spasso-nella-fisica-moderna-libro-vulpiani-puglisi-vergni-cencini-recensione/",
+    "to": "/molto-piu-che-un-mucchio-di-pietre-una-passeggiata-nella-fisica-per-capire-il-mondo/",
+    "status": 301,
+    "wp_slug": "a-spasso-nella-fisica-moderna-libro-vulpiani-puglisi-vergni-cencini-recensione",
+    "sanity_slug": "molto-piu-che-un-mucchio-di-pietre-una-passeggiata-nella-fisica-per-capire-il-mondo",
+    "title": "«Molto più che un mucchio di pietre», una passeggiata nella fisica per capire il mondo"
+  },
+  {
+    "wp_id": 133868,
+    "from": "/che-vuol-dire-questo-commenti-dimenticati-scienziati-studio/",
+    "to": "/che-c-o-vuol-dire-questo-i-commenti-dimenticati-dagli-scienziati-nei-loro-articoli/",
+    "status": 301,
+    "wp_slug": "che-vuol-dire-questo-commenti-dimenticati-scienziati-studio",
+    "sanity_slug": "che-c-o-vuol-dire-questo-i-commenti-dimenticati-dagli-scienziati-nei-loro-articoli",
+    "title": "“Che c***o vuol dire questo?”, i commenti dimenticati dagli scienziati nei loro articoli"
+  },
+  {
+    "wp_id": 133899,
+    "from": "/robert-falcon-scott-relitto-terra-nova-groenlandia-antartide-spedizione/",
+    "to": "/terra-nova-immagini-relitto-robert-falcon-scott-antartide-groenlandia/",
+    "status": 301,
+    "wp_slug": "robert-falcon-scott-relitto-terra-nova-groenlandia-antartide-spedizione",
+    "sanity_slug": "terra-nova-immagini-relitto-robert-falcon-scott-antartide-groenlandia",
+    "title": "Le incredibili immagini del relitto della Terra Nova, la nave del comandante Robert Falcon Scott"
+  },
+  {
+    "wp_id": 133935,
+    "from": "/legittima-difesa-armi-crimini-violenti-dati-studi/",
+    "to": "/cosa-dicono-i-dati-su-armi-legittima-difesa-e-crimini-violenti/",
+    "status": 301,
+    "wp_slug": "legittima-difesa-armi-crimini-violenti-dati-studi",
+    "sanity_slug": "cosa-dicono-i-dati-su-armi-legittima-difesa-e-crimini-violenti",
+    "title": "Cosa dicono i dati su armi, legittima difesa e crimini violenti"
+  },
+  {
+    "wp_id": 134138,
+    "from": "/finalmente-sappiamo-chi-e-lanimale-che-scava-esagoni-da-mezzo-miliardo-di-anni/",
+    "to": "/finalmente-sappiamo-chi-e-l-animale-che-scava-esagoni-da-mezzo-miliardo-di-anni/",
+    "status": 301,
+    "wp_slug": "finalmente-sappiamo-chi-e-lanimale-che-scava-esagoni-da-mezzo-miliardo-di-anni",
+    "sanity_slug": "finalmente-sappiamo-chi-e-l-animale-che-scava-esagoni-da-mezzo-miliardo-di-anni",
+    "title": "Finalmente sappiamo chi è l’animale che scava esagoni da mezzo miliardo di anni"
+  }
+]
