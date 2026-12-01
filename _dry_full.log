@@ -1,0 +1,66 @@
+﻿Modalità: DRY-RUN (nessuna scrittura) | output: C:\Users\sandr\Documents\Progetti\galileo-mvp\src\content\archivio
+Perimetro: 21291 articoli | attachments: 13319
+  elaborati 2000/21291
+  elaborati 4000/21291
+  elaborati 6000/21291
+  elaborati 8000/21291
+  elaborati 10000/21291
+  elaborati 12000/21291
+  elaborati 14000/21291
+  elaborati 16000/21291
+  elaborati 18000/21291
+  elaborati 20000/21291
+
+==============================================================================
+REPORT ESPORTAZIONE ARCHIVIO
+==============================================================================
+Articoli elaborati: 21291 (perimetro <2025-01-01, attivi, non in skip: 21291)
+
+COLLISIONI DI SLUG (risolte con {slug}-{wp_id}): 0
+   slug normalizzati (caratteri non ammessi): 2 [(82780, '%ca%bboumuamua-asteroide-interstellare-in-realta-cometa', 'oumuamua-asteroide-interstellare-in-realta-cometa'), (116042, 'bozza-libro-manfred-l%ce%b0tz-psicoterapia', 'bozza-libro-manfred-ltz-psicoterapia')]
+
+RELINLINE (<aside class="rel-inline-box">): candidati 2030 | generati 1828 | per pattern {'D': 1195, 'A': 289, 'F': 105, 'B': 239} | articoli coinvolti 1403
+   non convertiti (lasciati testo/link): {'slug-assente-nel-db': 108, 'D-anchor-diverso-dal-titolo': 47, 'link-non-articolo': 40, 'self-link': 5, 'articolo-eliminato': 2}
+
+RECENSIONI isReview rilevate: 637 | per via: {'testo': 575, 'caption': 62}
+   con bookCoverUrl: 98 | con editore: 628 | con autore: 637 | con url: 297
+   copertine promosse dal corpo: 12
+   rel-inline-group creati: 154 in 150 articoli
+   casi ambigui lasciati intatti: {'caption-ambigua': 24, 'scheda-ambigua': 6, 'scheda-non-allineabile': 3}
+
+CREDITS estratti (imageCreditText): 7588 | con imageCreditUrl: 3632 | origine {'blocco': 5345, 'fallback-caption': 2232, 'parentesi': 11}
+   imageCaption valorizzate: 234 | caption spuri ripuliti: 3550
+
+MOJIBAKE 2004 (5 casi noti):
+   wp_id 27842: sostituzioni   9 | residui mojibake/U+FFFD: no
+   wp_id 27843: sostituzioni   4 | residui mojibake/U+FFFD: no
+   wp_id 27844: sostituzioni  20 | residui mojibake/U+FFFD: no
+   wp_id 34020: sostituzioni  10 | residui mojibake/U+FFFD: no
+   wp_id 27856: sostituzioni  11 | residui mojibake/U+FFFD: no
+   altri articoli riparati: [32014, 32574, 28934, 35532, 29098, 29122, 29160, 35648, 35677, 35892, 36204, 36269, 29601, 36403, 36944, 37328, 37547, 37710, 37751, 30994, 30170, 31184, 25627, 31302, 31390, 31393, 31419, 31436, 31453, 31462, 31457, 31496, 31504, 31537, 31548, 31570, 30249, 31587, 31600, 31607, 31621, 31662, 31683, 31700, 31725, 31731, 29286, 29287, 30276, 31797, 37791, 37786, 37827, 31007, 37858, 37883, 37894, 37915, 37933, 38266, 38300, 38310, 38396, 38405, 38463, 38482, 38700, 38818, 38831, 29915, 38899, 38913, 38927, 38946, 38949, 29983, 38966, 30063, 30102, 48795, 49176, 49398, 49583, 49684, 49872, 50321, 50543, 50573, 50666, 50759, 50994, 51079, 51213, 51573, 51643, 51667, 51765, 51855, 52017, 52138, 52868, 52872, 52992, 53939, 54091, 54399, 54610, 54658, 54790, 54860, 54883, 54951, 55241, 55253, 55430, 55599, 55888, 55921, 56141, 56357, 56447, 56638, 56886, 56995, 57075, 57385, 57500, 57722, 57840, 58173, 58399, 58423, 58537, 58557, 58604, 58626, 58678, 58719, 58828, 58902, 58914, 59030, 59340, 59410, 59428, 59520, 59836, 59937, 62932, 63003, 63322, 63815, 63863, 63671, 64776, 64976, 65157, 65608, 65755, 66793, 66830, 66833, 67603, 68015, 68083, 68455, 68567, 69176, 70228, 70405, 73911, 74391, 74913, 76819, 77156, 77931, 77963, 79503, 79654, 79993, 80122, 80559, 80583, 81414, 82296, 82935, 83439, 84673, 86573, 86670, 87124, 87519, 89447, 91531, 97158, 99538, 101918, 103371, 109005, 115234, 118793, 129859, 131239, 131306, 131907, 132012] | articoli con mojibake residuo nell'output: []
+
+COSTRUTTI: blockquote=15, blockquote_embed=178, caption_shortcode=1074, cover_promossa=12, embed=494, embed_html=70, embed_social=494, figure_vuota=3, heading_h1=17, heading_h3=1386, heading_h4=11, heading_h5=12, heading_h6=2, iframe=377, img_figure=2287, img_inline=2323, img_wp_id_senza_attachment=164, inline_sub=499, inline_sup=420, leggi_anche=1, link_esterno=61872, link_interni_non_risolti=2243, link_interni_riscritti=8365, link_interno=13023, lista=229, liste=227, rel_group=154, rel_inline=1828, shortcode_caption=1074, shortcode_embed=5, shortcode_video=4, sub_con_lettere=109, sub_convertito=387, sup_con_lettere=47, sup_convertito=338, video_shortcode=4
+
+MAPPATURE: senza categoria: [] | fallback Redazione: 0 | autori non risolti: 0 | senza tag: 2671 | tag non risolti: 0
+   abstract: {'primo-paragrafo': 4791, 'excerpt': 16487, 'vuoto': 13} | body vuoti: [29719, 29722, 29723, 30295]
+
+WARNING / URL SCARTATI: 54
+   per tipo: {'href scartato': 48, 'imageCreditUrl scartato': 6}
+   32323: href scartato: http://Svelato il mistero dell’“Origine delle specie”
+   37180: href scartato: http://href="https://www.galileonet.it/2011/07/val-di-susa-quali-sono-i-vantaggi
+   30141: href scartato: http://addirittura/
+   38092: href scartato: http://Tutta%20l%27Italia%20del%20bosone%20da%20Nobel
+   56325: imageCreditUrl scartato: http://Un’antenna per migliorare le comunicazioni spaziali
+   57116: imageCreditUrl scartato: http://Gianluca Casponi
+   57196: href scartato: http://S0306452215005965
+   58112: href scartato: http://Ecco i dati sui tumori in Italia nel 2015
+   58604: href scartato: http://users/sandroiannaccone/Downloads/10005470ProgrammaFdS_15.pdf
+   58604: href scartato: http://users/sandroiannaccone/Downloads/10005470ProgrammaFdS_15.pdf
+   59428: href scartato: http://(https://www.youtube.com/watch?v=A4SEBgRhEvI&utm_source=GlobalMasterlist&
+   59428: href scartato: http://(https://www.youtube.com/watch?v=A4SEBgRhEvI&utm_source=GlobalMasterlist&
+   60474: href scartato: http://(foto: Caltech/R. Hurt (IPAC))
+   65028: imageCreditUrl scartato: http://_wp_link_placeholder
+   66843: href scartato: http://University of Eastern Finland
+   validazione blocchi (non bloccante, il rendering li neutralizza): 6 articoli [(35334, ['mark orfano: 13fa589080c9']), (30810, ['mark orfano: ff1c1c8feed2']), (89805, ['href non valido: http:// bit.ly/2L0aRXW']), (91797, ['href non valido: http:// https://www.galileonet.it/riscaldamento-da-meteoriti/']), (93429, ['href non valido: http:// https://www.sciencedirect.com/science/article/pii/S0308597X13000055'])]
+
+ERRORI FATALI: 0
